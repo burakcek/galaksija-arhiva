@@ -322,16 +322,22 @@
     "month": "мај",
     "filename": "Broj-14-Maj-1973_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-14-Maj-1973_compressed.pdf",
-    "status": "contents",
-    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
-    "summary": "Skylab како лабораторија во орбита; историска хипотеза за супернова поврзана со исчезнувањето на диносаурусите. Последново е тема за научна проверка, не потврден факт.",
+    "status": "article",
+    "scope": "Прочитани избрани стр. 16–17; историската хипотеза за супернова како причина за исчезнувањето на диносаурусите е споредена со современи геолошки докази. Не е прочитан целиот број.",
+    "summary": "Написот ја поврзува наводната експанзија на голем гасен прстен и супернова со изумирањето на диносаурусите; современите геолошки и изотопски мерења го поддржуваат ударот Чиксулуб како главна причина за масовното изумирање на границата K–Pg.",
     "topics": [
-      "Skylab",
       "Супернови",
-      "Изумирање"
+      "Чиксулуб",
+      "Масовно изумирање"
     ],
-    "pages": "печатени страници според содржината: 7, 16, 32",
-    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-14-Maj-1973_compressed.pdf#page=3"
+    "pages": "PDF стр. 16–17",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-14-Maj-1973_compressed.pdf#page=16",
+    "modernSources": [
+      {
+        "label": "Science (2024): рутениумски изотопи",
+        "url": "https://doi.org/10.1126/science.adk4868"
+      }
+    ]
   },
   {
     "id": "15",
@@ -413,15 +419,26 @@
     "month": "ноември",
     "filename": "Broj-19-Novembar-1973.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-19-Novembar-1973.pdf",
-    "status": "contents",
-    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
-    "summary": "Други планетарни системи пред современата ера на потврдените егзопланети; сателити во служба на Земјата. Оригиналното научно тврдење допрва се чита.",
+    "status": "article",
+    "scope": "Прочитани избрани PDF стр. 15–17 со OCR, споредени со податоци од NASA Exoplanet Archive. Не е прочитан целиот број.",
+    "summary": "Стариот текст ги дискутира планетарните системи и тогашните наводни гигантски планети кај Барнардовата ѕвезда. Тие не се потврдени и историскиот сигнал е поврзан со инструментална грешка. Во 2024–2025 се потврдени четири различни нискомасени планети во многу блиски орбити.",
     "topics": [
       "Егзопланети",
-      "Сателити"
+      "Барнардова ѕвезда",
+      "Астрометрија"
     ],
-    "pages": "печатени страници според содржината: 15, 20",
-    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-19-Novembar-1973.pdf#page=3"
+    "pages": "PDF стр. 15–17",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-19-Novembar-1973.pdf#page=15",
+    "modernSources": [
+      {
+        "label": "NASA: четири планети",
+        "url": "https://science.nasa.gov/universe/exoplanets/discovery-alert-four-little-planets-one-big-step/"
+      },
+      {
+        "label": "NASA: историски лажни детекции",
+        "url": "https://science.nasa.gov/universe/exoplanets/exoplanets-2020-looking-back-to-the-future/"
+      }
+    ]
   },
   {
     "id": "20",
@@ -576,16 +593,26 @@
     "month": "август",
     "filename": "Broj-28-Avgust-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-28-Avgust-1974_compressed.pdf",
-    "status": "contents",
-    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
-    "summary": "Возраст на елементите во вселената, орбиталната станица Салјут-3 и физичка врска меѓу микросветот и галаксиите.",
+    "status": "article",
+    "scope": "Прочитани избрани PDF стр. 12–13; споредба со Planck и современи набљудувања на нуклеосинтеза. Не е прочитан целиот број.",
+    "summary": "Раните процени на староста на универзумот и елементите се споредени со современите модели на космологија: околу 13,8 милијарди години во ΛCDM, со дополнителни извори на тешки елементи како спојувања на неутронски ѕвезди.",
     "topics": [
+      "Возраст на универзумот",
       "Нуклеосинтеза",
-      "Космологија",
-      "Фундаментална физика"
+      "Космологија"
     ],
-    "pages": "печатени страници според содржината: 12, 16, 40",
-    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-28-Avgust-1974_compressed.pdf#page=3"
+    "pages": "PDF стр. 12–13",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-28-Avgust-1974_compressed.pdf#page=12",
+    "modernSources": [
+      {
+        "label": "Planck 2018",
+        "url": "https://arxiv.org/abs/1807.06209"
+      },
+      {
+        "label": "Nature: стронциум од спојување неутронски ѕвезди",
+        "url": "https://www.nature.com/articles/s41586-019-1676-3"
+      }
+    ]
   },
   {
     "id": "29",
@@ -684,16 +711,30 @@
     "month": "февруари",
     "filename": "Broj-34-Februar-1975_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-34-Februar-1975_compressed.pdf",
-    "status": "contents",
-    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
-    "summary": "Дрвјата како архивски записи за вселенски појави, истражување од Јупитер кон Сатурн и историја на изгубени научни откритија.",
+    "status": "article",
+    "scope": "Прочитана PDF стр. 12 за дендрохронологија и космичко зрачење; споредба со научни трудови 2012–2026. Не е прочитан целиот број.",
+    "summary": "Напис од 1975 ја препознава можноста за читање на историјата на космичкото зрачење преку јаглерод-14 во годишните прстени на дрвјата. Научниот принцип е потврден со Мијаке-настаните, но специфичната врска со суперновата од 1054 не е воспоставена; новите мерења од 2026 сугерираат пораст што веројатно започнал пред експлозијата.",
     "topics": [
-      "Дендрохронологија",
-      "Планети",
-      "Историја на науката"
+      "Радиојаглерод",
+      "Мијаке-настани",
+      "Космички зраци"
     ],
-    "pages": "печатени страници според содржината: 12, 16, 26",
-    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-34-Februar-1975_compressed.pdf#page=3"
+    "pages": "PDF стр. 12",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-34-Februar-1975_compressed.pdf#page=12",
+    "modernSources": [
+      {
+        "label": "Nature 2012: 774–775",
+        "url": "https://www.nature.com/articles/nature11123"
+      },
+      {
+        "label": "Nature Communications 2015: повеќе изотопи",
+        "url": "https://www.nature.com/articles/ncomms9611"
+      },
+      {
+        "label": "Radiocarbon 2026: 1053–1055",
+        "url": "https://doi.org/10.1017/RDC.2026.10202"
+      }
+    ]
   },
   {
     "id": "35",
