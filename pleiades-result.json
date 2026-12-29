@@ -1,0 +1,21 @@
+{
+  "catalog": "Ilin et al. A&A 645 A42 (2021); CDS VizieR J/A+A/645/A42",
+  "query": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A%2BA/645/A42&-out.all=1&-out.max=10000",
+  "all_records": 3844,
+  "cluster_counts": {
+    "pleiades": 1583,
+    "praesepe": 1849,
+    "ngc6774": 9,
+    "ngc2682": 1,
+    "hyades": 402
+  },
+  "pleiades": {
+    "events": 1583,
+    "distinct_EPIC_ids": 487,
+    "median_events_per_detected_star": 3,
+    "one_event_stars": 132,
+    "multiple_event_stars": 355,
+    "median_relative_amplitude": 0.0741
+  },
+  "limits": "Flare-positive catalogue only; excludes non-detections. No comparison of whole-cluster total against historical estimate without membership, completeness, baseline, sensitivity and bandpass. Not a novel discovery."
+}
