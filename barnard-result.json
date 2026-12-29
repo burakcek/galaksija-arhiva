@@ -1,0 +1,58 @@
+{
+  "source": "NASA Exoplanet Archive TAP pscomppars; hostname LIKE Barnard%",
+  "query": "select pl_name,hostname,pl_orbper,pl_orbsmax,pl_bmasse,pl_bmassprov,disc_year,discoverymethod from pscomppars where hostname like 'Barnard%'",
+  "retrieved_utc": "2026-12-29",
+  "planets": [
+    {
+      "pl_name": "Barnard b",
+      "hostname": "Barnard's star",
+      "pl_orbper": "3.15420000000",
+      "pl_orbsmax": "0.0229000000",
+      "pl_bmasse": "0.29900000",
+      "pl_bmassprov": "Msini",
+      "disc_year": "2024",
+      "discoverymethod": "Radial Velocity"
+    },
+    {
+      "pl_name": "Barnard e",
+      "hostname": "Barnard's star",
+      "pl_orbper": "6.73920000000",
+      "pl_orbsmax": "0.0381000000",
+      "pl_bmasse": "0.19300000",
+      "pl_bmassprov": "Msini",
+      "disc_year": "2025",
+      "discoverymethod": "Radial Velocity"
+    },
+    {
+      "pl_name": "Barnard d",
+      "hostname": "Barnard's star",
+      "pl_orbper": "2.34020000000",
+      "pl_orbsmax": "0.0188000000",
+      "pl_bmasse": "0.26300000",
+      "pl_bmassprov": "Msini",
+      "disc_year": "2025",
+      "discoverymethod": "Radial Velocity"
+    },
+    {
+      "pl_name": "Barnard c",
+      "hostname": "Barnard's star",
+      "pl_orbper": "4.12440000000",
+      "pl_orbsmax": "0.0274000000",
+      "pl_bmasse": "0.33500000",
+      "pl_bmassprov": "Msini",
+      "disc_year": "2025",
+      "discoverymethod": "Radial Velocity"
+    }
+  ],
+  "historical_hypothesis": {
+    "earth_masses": [
+      250,
+      350
+    ],
+    "semimajor_axis_au": [
+      2.8,
+      4.5
+    ]
+  },
+  "limits": "Latest confirmed composite parameters, minimum mass Msini for RV. Does not by itself exclude additional planets."
+}
