@@ -1,0 +1,25 @@
+{
+  "target": "Pi Mensae / TIC 261136679",
+  "source": "https://archive.stsci.edu/hlsps/tess-data-alerts/hlsp_tess-data-alerts_tess_phot_00261136679-s01_tess_v1_lc.fits",
+  "sector": 1,
+  "valid_points": 18067,
+  "days_span": 27.878716564992374,
+  "period_days": 10.54034229828851,
+  "reference_days": 6.266571,
+  "delta_days": 4.273771298288509,
+  "depth_ppm": 236.56594003405345,
+  "duration_hours": 5.04,
+  "bls_snr": 47.88686447853612,
+  "epoch_btjd": 1327.8799832846082,
+  "method": "PDCSAP, QUALITY=0, median detrend, BLS SNR; 1\u201312 d, durations 0.06\u20130.21 d",
+  "classification": "blind test failed: dominant period is different; prior-informed check recovered known period; no new candidate",
+  "prior_test": {
+    "period_days": 6.266383191595798,
+    "reference_days": 6.266571,
+    "difference_seconds": -16.226646123030264,
+    "duration_hours": 2.88,
+    "depth_ppm": 179.9396108664736,
+    "bls_snr": 40.29320729667679,
+    "epoch_btjd": 1325.5069832846082
+  }
+}
