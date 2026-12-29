@@ -1,0 +1,66 @@
+{
+  "source": "Ilin et al. 2021, A&A 645 A42, CDS catalogue J/A+A/645/A42",
+  "stars": 2111,
+  "detected_stars": 1071,
+  "no_catalogued_flares": 1040,
+  "flares": 3844,
+  "detection_fraction_pct": 50.734249171009,
+  "count_bins": {
+    "0": 1040,
+    "1": 277,
+    "2–3": 383,
+    "4–9": 358,
+    "10+": 53
+  },
+  "temperature_bins": [
+    {
+      "min_K": 2500,
+      "max_K_exclusive": 3000,
+      "sample": 80,
+      "detected": 32,
+      "percent": 40.0
+    },
+    {
+      "min_K": 3000,
+      "max_K_exclusive": 3500,
+      "sample": 1176,
+      "detected": 846,
+      "percent": 71.93877551020408
+    },
+    {
+      "min_K": 3500,
+      "max_K_exclusive": 4000,
+      "sample": 260,
+      "detected": 92,
+      "percent": 35.38461538461539
+    },
+    {
+      "min_K": 4000,
+      "max_K_exclusive": 4500,
+      "sample": 138,
+      "detected": 37,
+      "percent": 26.81159420289855
+    },
+    {
+      "min_K": 4500,
+      "max_K_exclusive": 5000,
+      "sample": 106,
+      "detected": 25,
+      "percent": 23.58490566037736
+    },
+    {
+      "min_K": 5000,
+      "max_K_exclusive": 6001,
+      "sample": 351,
+      "detected": 39,
+      "percent": 11.11111111111111
+    }
+  ],
+  "temperature_unbinned": 0,
+  "pleiades_star_count_with_flares": 487,
+  "pleiades_flares": 1583,
+  "pleiades_multiple": 355,
+  "pleiades_unflagged_amplitude_count": 1539,
+  "pleiades_unflagged_median_percent": 7.55,
+  "limitations": "Detected fraction of published sample only. Temperature bins mix clusters, ages, cadences and sensitivity; a zero does not prove inactivity. Stars table lacks cluster label; Pleiades denominator not estimated here. No causal inference or novel discovery."
+}
