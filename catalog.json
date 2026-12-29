@@ -233,10 +233,35 @@
     "month": "февруари",
     "filename": "Broj-11-Februar-1973_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-11-Februar-1973_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "article",
+    "scope": "Прочитани избрани страници преку OCR на оригиналот и проверени современи научни извори; не е прочитан целиот број.",
+    "summary": "Посебно важни се тогашните процени за Уран, првичниот извештај на Чарлс Ковал за суперновата SN 1972E, хипотезата за исчезната планета Фаетон и теоретските тахиони. Современите мерења коригираат повеќе стари тврдења и отвораат нови прашања за Уран и променливи извори.",
+    "topics": [
+      "Уран",
+      "Супернови",
+      "Астероиди",
+      "Тахиони"
+    ],
+    "pages": "PDF стр. 21–24, 40–41; содржина PDF стр. 3",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-11-Februar-1973_compressed.pdf#page=21",
+    "modernSources": [
+      {
+        "label": "NASA – прецизна ротација на Уран",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-helps-determine-uranus-rotation-rate-with-unprecedented-precision/"
+      },
+      {
+        "label": "Nature Astronomy – преанализа Voyager 2",
+        "url": "https://www.nature.com/articles/s41550-024-02389-3"
+      },
+      {
+        "label": "NASA/NTRS – SN 1972E Type Ia",
+        "url": "https://ntrs.nasa.gov/citations/19950048229"
+      },
+      {
+        "label": "NASA – астероиди",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/"
+      }
+    ]
   },
   {
     "id": "12",
@@ -245,10 +270,32 @@
     "month": "март",
     "filename": "Broj-12-Mart-1973_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-12-Mart-1973_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "article",
+    "scope": "Прочитани избрани страници од оригиналот преку OCR и споредени со современа литература; не е прочитан целиот број.",
+    "summary": "Истражувањата на Виктор Амбарцумјан и Бјураканската опсерваторија за блескави ѕвезди, предвидување на голем број во Плејадите, рани сознанија за Нептун и размислувањата на Јосиф Шкловски за потрага по разумен живот. Податоците од Кеплер/K2 го потврдуваат постоењето и честотата на ѕвездени блесоци, но не го докажуваат секое старо нумеричко тврдење.",
+    "topics": [
+      "Плејади",
+      "Ѕвездени блесоци",
+      "Нептун",
+      "SETI",
+      "Месечина"
+    ],
+    "pages": "PDF стр. 16–21; содржина PDF стр. 3",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-12-Mart-1973_compressed.pdf#page=17",
+    "modernSources": [
+      {
+        "label": "Ilin et al., A&A 645 A42 (2021)",
+        "url": "https://arxiv.org/abs/2010.05576"
+      },
+      {
+        "label": "Плејади во ерата на Gaia",
+        "url": "https://arar.sci.am/Content/379962/2023.2.pdf#page=80"
+      },
+      {
+        "label": "NASA – технопотписи",
+        "url": "https://science.nasa.gov/universe/search-for-life/searching-for-signs-of-intelligent-life-technosignatures/"
+      }
+    ]
   },
   {
     "id": "13",
