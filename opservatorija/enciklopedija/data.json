@@ -1,0 +1,1742 @@
+{
+  "schema": 1,
+  "classification": "Приспособена образовна класификација врз основа на OECD Frascati Manual 2015, табела 2.2 (42 подрачја во шест основни групи). Поимникот е редакциски, а научниот метод е трансверзална дополнителна група.",
+  "groups": [
+    [
+      "natural",
+      "Природни и формални науки",
+      "Формални модели и природни појави.",
+      "#286f79"
+    ],
+    [
+      "engineering",
+      "Инженерство и технологии",
+      "Примена на научното знаење во системи и материјали.",
+      "#486890"
+    ],
+    [
+      "health",
+      "Медицински и здравствени науки",
+      "Биолошки механизми, здравје и грижа заснована на докази.",
+      "#357452"
+    ],
+    [
+      "agriculture",
+      "Земјоделски и ветеринарни науки",
+      "Храна, растенија, животни, почва и одржливост.",
+      "#78903b"
+    ],
+    [
+      "social",
+      "Општествени науки",
+      "Однесување, институции, економија и општества.",
+      "#93653b"
+    ],
+    [
+      "humanities",
+      "Хуманистички науки и уметности",
+      "Историја, јазик, мисла и културни изрази.",
+      "#794a75"
+    ],
+    [
+      "method",
+      "Научен метод",
+      "Мерење, експерименти, логика и проверка на резултати.",
+      "#a65e43"
+    ]
+  ],
+  "sources": {
+    "oecd": [
+      "OECD — Frascati Manual 2015, класификација на научни области",
+      "https://www.oecd.org/content/dam/oecd/en/publications/reports/2015/10/frascati-manual-2015_g1g57dcb/9789264239012-en.pdf#page=61"
+    ],
+    "astro": [
+      "NASA Science — астрономски поимник",
+      "https://science.nasa.gov/universe/glossary/"
+    ],
+    "physics": [
+      "OpenStax — University Physics, том 2",
+      "https://openstax.org/books/university-physics-volume-2/pages/preface"
+    ],
+    "math": [
+      "OpenStax — Introductory Statistics 2e",
+      "https://openstax.org/books/introductory-statistics-2e/pages/1-introduction"
+    ],
+    "chem": [
+      "OpenStax — Chemistry 2e",
+      "https://openstax.org/books/chemistry-2e/pages/1-introduction"
+    ],
+    "bio": [
+      "OpenStax — Biology 2e",
+      "https://openstax.org/books/biology-2e/pages/1-introduction"
+    ],
+    "anatomy": [
+      "OpenStax — Anatomy and Physiology 2e",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-introduction"
+    ],
+    "earth": [
+      "USGS — научни геолошки истражувања",
+      "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+    ],
+    "climate": [
+      "NASA — климатски податоци",
+      "https://science.nasa.gov/earth/data/climate-data/"
+    ],
+    "ai": [
+      "NIST — поимник за вештачка интелигенција",
+      "https://airc.nist.gov/glossary/"
+    ],
+    "psych": [
+      "OpenStax — Psychology 2e",
+      "https://openstax.org/books/psychology-2e/pages/1-introduction"
+    ],
+    "social": [
+      "OpenStax — Social Sciences",
+      "https://openstax.org/new-subjects/social-sciences-books"
+    ],
+    "econ": [
+      "OpenStax — Principles of Economics 2e",
+      "https://openstax.org/books/principles-economics-2e/pages/preface"
+    ],
+    "measure": [
+      "NIST — мерна несигурност",
+      "https://pml.nist.gov/cuu/Uncertainty/glossary.html"
+    ],
+    "history": [
+      "UNESCO — класификација на истражувачки области",
+      "https://databrowser.uis.unesco.org/resources/glossary/2442"
+    ]
+  },
+  "entries": [
+    {
+      "id": "granka-1",
+      "type": "branch",
+      "name": "Математика",
+      "group": "natural",
+      "description": "Наука за структури, количества, облици и логички односи; развива докази и апстрактни модели.",
+      "rubric": "physics",
+      "source": "math",
+      "keywords": "Математи"
+    },
+    {
+      "id": "granka-2",
+      "type": "branch",
+      "name": "Компјутерски и информациски науки",
+      "group": "natural",
+      "description": "Истражува алгоритми, информации, пресметување, вештачка интелигенција и софтвер.",
+      "rubric": "tech",
+      "source": "ai",
+      "keywords": "Компјутерс информацис наук"
+    },
+    {
+      "id": "granka-3",
+      "type": "branch",
+      "name": "Физички науки",
+      "group": "natural",
+      "description": "Ги проучува материјата, енергијата, движењето и фундаменталните сили, вклучувајќи астрономија.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "Физич наук"
+    },
+    {
+      "id": "granka-4",
+      "type": "branch",
+      "name": "Хемиски науки",
+      "group": "natural",
+      "description": "Ги испитува составот, својствата и реакциите на супстанциите, од атоми до материјали.",
+      "rubric": "physics",
+      "source": "chem",
+      "keywords": "Хемис наук"
+    },
+    {
+      "id": "granka-5",
+      "type": "branch",
+      "name": "Науки за Земјата и животната средина",
+      "group": "natural",
+      "description": "Истражува геологија, атмосфера, океани, клима и промени на земјината површина.",
+      "rubric": "earth",
+      "source": "earth",
+      "keywords": "Наук Земја животна среди"
+    },
+    {
+      "id": "granka-6",
+      "type": "branch",
+      "name": "Биолошки науки",
+      "group": "natural",
+      "description": "Ги проучува живите организми, нивното потекло, функционирање и меѓусебни односи.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "Биолош наук"
+    },
+    {
+      "id": "granka-7",
+      "type": "branch",
+      "name": "Други природни науки",
+      "group": "natural",
+      "description": "Интердисциплинарни области кои се развиваат на границата меѓу повеќе природни науки.",
+      "rubric": "experiments",
+      "source": "oecd",
+      "keywords": "Друг природ наук"
+    },
+    {
+      "id": "granka-8",
+      "type": "branch",
+      "name": "Градежно инженерство",
+      "group": "engineering",
+      "description": "Проектирање и проверка на градби, инфраструктура и безбедност на конструкциите.",
+      "rubric": "tech",
+      "source": "oecd",
+      "keywords": "Градеж инженерст"
+    },
+    {
+      "id": "granka-9",
+      "type": "branch",
+      "name": "Електротехника, електроника и информациско инженерство",
+      "group": "engineering",
+      "description": "Наука и техника на електрични системи, електронски кола, комуникации и сигнална обработка.",
+      "rubric": "tech",
+      "source": "oecd",
+      "keywords": "Електротехник електрони информацис инженерст"
+    },
+    {
+      "id": "granka-10",
+      "type": "branch",
+      "name": "Машинско инженерство",
+      "group": "engineering",
+      "description": "Ги анализира машините, механизмите, енергијата, топлината и механичкото производство.",
+      "rubric": "tech",
+      "source": "oecd",
+      "keywords": "Машинс инженерст"
+    },
+    {
+      "id": "granka-11",
+      "type": "branch",
+      "name": "Хемиско инженерство",
+      "group": "engineering",
+      "description": "Развива и оптимизира индустриски процеси за претворање материјали и енергија.",
+      "rubric": "tech",
+      "source": "chem",
+      "keywords": "Хемис инженерст"
+    },
+    {
+      "id": "granka-12",
+      "type": "branch",
+      "name": "Инженерство на материјали",
+      "group": "engineering",
+      "description": "Ги поврзува структурата, својствата и обработката на материјалите за одредена примена.",
+      "rubric": "tech",
+      "source": "chem",
+      "keywords": "Инженерст материја"
+    },
+    {
+      "id": "granka-13",
+      "type": "branch",
+      "name": "Медицинско инженерство",
+      "group": "engineering",
+      "description": "Развива уреди, инструменти и технолошки системи за медицинско истражување и здравствена грижа.",
+      "rubric": "tech",
+      "source": "oecd",
+      "keywords": "Медицинс инженерст"
+    },
+    {
+      "id": "granka-14",
+      "type": "branch",
+      "name": "Инженерство на животната средина",
+      "group": "engineering",
+      "description": "Применува инженерски методи за управување со вода, отпад, емисии и ресурси.",
+      "rubric": "earth",
+      "source": "earth",
+      "keywords": "Инженерст животна среди"
+    },
+    {
+      "id": "granka-15",
+      "type": "branch",
+      "name": "Еколошка биотехнологија",
+      "group": "engineering",
+      "description": "Користи биолошки процеси за еколошки цели, како прочистување и разградување отпад.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "Еколош биотехнологи"
+    },
+    {
+      "id": "granka-16",
+      "type": "branch",
+      "name": "Индустриска биотехнологија",
+      "group": "engineering",
+      "description": "Применува ензими, клетки и организми во производство на материјали и други производи.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "Индустрис биотехнологи"
+    },
+    {
+      "id": "granka-17",
+      "type": "branch",
+      "name": "Нанотехнологија",
+      "group": "engineering",
+      "description": "Контролира и проучува материјали на нанометарска скала, каде својствата можат да се изменат.",
+      "rubric": "tech",
+      "source": "oecd",
+      "keywords": "Нанотехнологи"
+    },
+    {
+      "id": "granka-18",
+      "type": "branch",
+      "name": "Други инженерски науки",
+      "group": "engineering",
+      "description": "Специјализирани интердисциплинарни технологии во нови области.",
+      "rubric": "tech",
+      "source": "oecd",
+      "keywords": "Друг инженерс наук"
+    },
+    {
+      "id": "granka-19",
+      "type": "branch",
+      "name": "Основна медицина",
+      "group": "health",
+      "description": "Ги изучува нормалната и нарушената функција на човечкиот организам и биолошките механизми.",
+      "rubric": "biology",
+      "source": "anatomy",
+      "keywords": "Основ медици"
+    },
+    {
+      "id": "granka-20",
+      "type": "branch",
+      "name": "Клиничка медицина",
+      "group": "health",
+      "description": "Истражува дијагноза, превенција и третман преку клинички доказ и медицински стандарди.",
+      "rubric": "biology",
+      "source": "anatomy",
+      "keywords": "Клинич медици"
+    },
+    {
+      "id": "granka-21",
+      "type": "branch",
+      "name": "Здравствени науки",
+      "group": "health",
+      "description": "Го изучува здравјето на населението, превенцијата, здравствените услуги и нееднаквостите.",
+      "rubric": "biology",
+      "source": "oecd",
+      "keywords": "Здравстве наук"
+    },
+    {
+      "id": "granka-22",
+      "type": "branch",
+      "name": "Медицинска биотехнологија",
+      "group": "health",
+      "description": "Применува молекуларна биологија и биоинженерство во развој на медицински технологии.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "Медицинс биотехнологи"
+    },
+    {
+      "id": "granka-23",
+      "type": "branch",
+      "name": "Други медицински науки",
+      "group": "health",
+      "description": "Меѓудисциплинарни здравствени студии надвор од претходните категории.",
+      "rubric": "biology",
+      "source": "oecd",
+      "keywords": "Друг медицинс наук"
+    },
+    {
+      "id": "granka-24",
+      "type": "branch",
+      "name": "Земјоделство, шумарство и рибарство",
+      "group": "agriculture",
+      "description": "Ги изучува производството на храна, управувањето со шумите и водните биолошки ресурси.",
+      "rubric": "earth",
+      "source": "oecd",
+      "keywords": "Земјоделств шумарст рибарст"
+    },
+    {
+      "id": "granka-25",
+      "type": "branch",
+      "name": "Наука за животни и млекарство",
+      "group": "agriculture",
+      "description": "Ги проучува исхраната, физиологијата, благосостојбата и одржливото одгледување животни.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "Наук живот млекарст"
+    },
+    {
+      "id": "granka-26",
+      "type": "branch",
+      "name": "Ветеринарна медицина",
+      "group": "agriculture",
+      "description": "Го истражува здравјето и болестите кај животните, благосостојбата и јавното здравје.",
+      "rubric": "biology",
+      "source": "oecd",
+      "keywords": "Ветеринар медици"
+    },
+    {
+      "id": "granka-27",
+      "type": "branch",
+      "name": "Земјоделска биотехнологија",
+      "group": "agriculture",
+      "description": "Применува биолошки методи во истражувањето на култури, почва и земјоделски системи.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "Земјоделс биотехнологи"
+    },
+    {
+      "id": "granka-28",
+      "type": "branch",
+      "name": "Други земјоделски науки",
+      "group": "agriculture",
+      "description": "Дополнителни специјализирани истражувања за храна, производство и рурални системи.",
+      "rubric": "earth",
+      "source": "oecd",
+      "keywords": "Друг земјоделс наук"
+    },
+    {
+      "id": "granka-29",
+      "type": "branch",
+      "name": "Психологија и когнитивни науки",
+      "group": "social",
+      "description": "Ги изучува умот, однесувањето, учењето, мислењето и когнитивните процеси.",
+      "rubric": "civilization",
+      "source": "psych",
+      "keywords": "Психологи когнитив наук"
+    },
+    {
+      "id": "granka-30",
+      "type": "branch",
+      "name": "Економија и бизнис",
+      "group": "social",
+      "description": "Истражува избори под ограничени ресурси, пазари, организации и економски системи.",
+      "rubric": "civilization",
+      "source": "econ",
+      "keywords": "Економи бизн"
+    },
+    {
+      "id": "granka-31",
+      "type": "branch",
+      "name": "Образовни науки",
+      "group": "social",
+      "description": "Ги истражува учењето, наставата, образовните методи и резултатите.",
+      "rubric": "experiments",
+      "source": "social",
+      "keywords": "Образов наук"
+    },
+    {
+      "id": "granka-32",
+      "type": "branch",
+      "name": "Социологија",
+      "group": "social",
+      "description": "Ги изучува општествените односи, групите, институциите и промените во општеството.",
+      "rubric": "civilization",
+      "source": "social",
+      "keywords": "Социологи"
+    },
+    {
+      "id": "granka-33",
+      "type": "branch",
+      "name": "Правни науки",
+      "group": "social",
+      "description": "Ги проучува правните системи, норми, институции и правната аргументација.",
+      "rubric": "civilization",
+      "source": "oecd",
+      "keywords": "Прав наук"
+    },
+    {
+      "id": "granka-34",
+      "type": "branch",
+      "name": "Политички науки",
+      "group": "social",
+      "description": "Ги истражува власта, институциите, јавните политики и политичкото однесување.",
+      "rubric": "civilization",
+      "source": "social",
+      "keywords": "Политич наук"
+    },
+    {
+      "id": "granka-35",
+      "type": "branch",
+      "name": "Социјална и економска географија",
+      "group": "social",
+      "description": "Ги изучува просторните односи меѓу население, стопанство и општествени процеси.",
+      "rubric": "earth",
+      "source": "social",
+      "keywords": "Социјал економс географи"
+    },
+    {
+      "id": "granka-36",
+      "type": "branch",
+      "name": "Медиуми и комуникации",
+      "group": "social",
+      "description": "Ги истражува медиумските системи, комуникациските процеси и ширењето информации.",
+      "rubric": "tech",
+      "source": "social",
+      "keywords": "Медиу комуникац"
+    },
+    {
+      "id": "granka-37",
+      "type": "branch",
+      "name": "Други општествени науки",
+      "group": "social",
+      "description": "Интердисциплинарни истражувања за човечкото општество и институциите.",
+      "rubric": "civilization",
+      "source": "social",
+      "keywords": "Друг општестве наук"
+    },
+    {
+      "id": "granka-38",
+      "type": "branch",
+      "name": "Историја и археологија",
+      "group": "humanities",
+      "description": "Истражува минати општества преку документи, предмети, материјални остатоци и критика на извори.",
+      "rubric": "civilization",
+      "source": "oecd",
+      "keywords": "Истори археологи"
+    },
+    {
+      "id": "granka-39",
+      "type": "branch",
+      "name": "Јазици и книжевност",
+      "group": "humanities",
+      "description": "Ги изучува јазичните системи, текстовите, преводот и книжевната традиција.",
+      "rubric": "civilization",
+      "source": "oecd",
+      "keywords": "Јази книжевно"
+    },
+    {
+      "id": "granka-40",
+      "type": "branch",
+      "name": "Филозофија, етика и религија",
+      "group": "humanities",
+      "description": "Критички ги истражува идеите, знаењето, вредностите, аргументите и религиските традиции.",
+      "rubric": "civilization",
+      "source": "oecd",
+      "keywords": "Филозофиј етик религи"
+    },
+    {
+      "id": "granka-41",
+      "type": "branch",
+      "name": "Уметности и историја на уметноста",
+      "group": "humanities",
+      "description": "Ги изучува визуелните, изведувачките и музичките уметности, нивната историја и интерпретација.",
+      "rubric": "civilization",
+      "source": "oecd",
+      "keywords": "Уметнос истори уметнос"
+    },
+    {
+      "id": "granka-42",
+      "type": "branch",
+      "name": "Други хуманистички науки",
+      "group": "humanities",
+      "description": "Меѓудисциплинарни студии на човечката култура, мисла и создавање.",
+      "rubric": "civilization",
+      "source": "oecd",
+      "keywords": "Друг хуманистич наук"
+    },
+    {
+      "id": "poim-1",
+      "type": "term",
+      "name": "Астрономија",
+      "group": "natural",
+      "description": "Ги проучува небесните тела и појавите во космосот, со набљудувања и физички модели.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "ѕвезди галаксии космологија"
+    },
+    {
+      "id": "poim-2",
+      "type": "term",
+      "name": "Астрофизика",
+      "group": "natural",
+      "description": "Ја применува физиката за да го објасни составот, еволуцијата и динамиката на небесните тела.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "пулсари ѕвезди"
+    },
+    {
+      "id": "poim-3",
+      "type": "term",
+      "name": "Астероид",
+      "group": "natural",
+      "description": "Карпесто или метално мало тело што орбитира околу Сонцето; некои се остатоци од раното создавање на Сончевиот систем.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "бену астероид"
+    },
+    {
+      "id": "poim-4",
+      "type": "term",
+      "name": "Атом",
+      "group": "natural",
+      "description": "Основна единица на хемиски елемент: има јадро со протони и обично неутрони, а електрони се наоѓаат околу него.",
+      "rubric": "physics",
+      "source": "chem",
+      "keywords": "атом"
+    },
+    {
+      "id": "poim-5",
+      "type": "term",
+      "name": "Алгоритам",
+      "group": "engineering",
+      "description": "Конечен, прецизно зададен процес за решавање проблем или извршување пресметка.",
+      "rubric": "tech",
+      "source": "ai",
+      "keywords": "алгоритам"
+    },
+    {
+      "id": "poim-6",
+      "type": "term",
+      "name": "Архимедов принцип",
+      "group": "natural",
+      "description": "Телото потопено во течност или гас добива нагорна сила еднаква на тежината на истиснатиот флуид.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "архимед"
+    },
+    {
+      "id": "poim-7",
+      "type": "term",
+      "name": "Бактерија",
+      "group": "natural",
+      "description": "Едноклеточен организам без мембрански оформено јадро; бактериите се многу разновидни и не сите предизвикуваат болести.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "микробиом"
+    },
+    {
+      "id": "poim-8",
+      "type": "term",
+      "name": "Биосфера",
+      "group": "natural",
+      "description": "Збир на деловите од Земјата во кои има живот и на нивните поврзани екосистеми.",
+      "rubric": "earth",
+      "source": "bio",
+      "keywords": "екосистем"
+    },
+    {
+      "id": "poim-9",
+      "type": "term",
+      "name": "Биохемија",
+      "group": "natural",
+      "description": "Ги изучува хемиските процеси и молекули во живите системи.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "протеин молекула"
+    },
+    {
+      "id": "poim-10",
+      "type": "term",
+      "name": "Биотехнологија",
+      "group": "engineering",
+      "description": "Користење организми, клетки или биомолекули во научни и технолошки процеси.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "биопроизводство"
+    },
+    {
+      "id": "poim-11",
+      "type": "term",
+      "name": "Вакцина",
+      "group": "health",
+      "description": "Подготовка што го обучува имунолошкиот систем да препознае одредена закана и да создаде имунолошка меморија.",
+      "rubric": "biology",
+      "source": "anatomy",
+      "keywords": "имун"
+    },
+    {
+      "id": "poim-12",
+      "type": "term",
+      "name": "Вектор",
+      "group": "natural",
+      "description": "Во математиката, објект со компоненти; во физика често претставува величина со модул и насока.",
+      "rubric": "physics",
+      "source": "math",
+      "keywords": "вектор"
+    },
+    {
+      "id": "poim-13",
+      "type": "term",
+      "name": "Веројатност",
+      "group": "natural",
+      "description": "Математичка мера на можноста да се случи настан, обично изразена меѓу 0 и 1.",
+      "rubric": "physics",
+      "source": "math",
+      "keywords": "веројатност"
+    },
+    {
+      "id": "poim-14",
+      "type": "term",
+      "name": "Вулканологија",
+      "group": "natural",
+      "description": "Ги изучува вулканите, магмата, еруптивните процеси и геолошките ризици.",
+      "rubric": "earth",
+      "source": "earth",
+      "keywords": "вулкан"
+    },
+    {
+      "id": "poim-15",
+      "type": "term",
+      "name": "Вештачка интелигенција",
+      "group": "engineering",
+      "description": "Компјутерски системи што изведуваат задачи како препознавање, генерирање, предвидување или одлучување според поставени цели.",
+      "rubric": "tech",
+      "source": "ai",
+      "keywords": "вештачка интелигенција"
+    },
+    {
+      "id": "poim-16",
+      "type": "term",
+      "name": "Галаксија",
+      "group": "natural",
+      "description": "Гравитациски поврзан систем од ѕвезди, гас, прашина и темна материја.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "галаксии"
+    },
+    {
+      "id": "poim-17",
+      "type": "term",
+      "name": "Ген",
+      "group": "natural",
+      "description": "Дел од генетска секвенца што придонесува за создавање функционален производ, како РНК или протеин.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "генет"
+    },
+    {
+      "id": "poim-18",
+      "type": "term",
+      "name": "Генетика",
+      "group": "natural",
+      "description": "Ги проучува наследувањето, промените и функциите на гените.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "генет"
+    },
+    {
+      "id": "poim-19",
+      "type": "term",
+      "name": "Геологија",
+      "group": "natural",
+      "description": "Проучување на составот, структурата, историјата и процесите на Земјата.",
+      "rubric": "earth",
+      "source": "earth",
+      "keywords": "земјотреси геологија"
+    },
+    {
+      "id": "poim-20",
+      "type": "term",
+      "name": "Гравитација",
+      "group": "natural",
+      "description": "Фундаментална интеракција поврзана со маса и енергија; во општата релативност се опишува со закривување на простор-времето.",
+      "rubric": "physics",
+      "source": "astro",
+      "keywords": "гравитација"
+    },
+    {
+      "id": "poim-21",
+      "type": "term",
+      "name": "Гравитациски бран",
+      "group": "natural",
+      "description": "Брановидна промена на геометријата на простор-времето што се шири со брзината на светлината.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "гравитациски бран"
+    },
+    {
+      "id": "poim-22",
+      "type": "term",
+      "name": "ДНК",
+      "group": "natural",
+      "description": "Дезоксирибонуклеинска киселина, молекула што кај повеќето организми ја носи наследната информација.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "днк"
+    },
+    {
+      "id": "poim-23",
+      "type": "term",
+      "name": "Далечинска детекција",
+      "group": "engineering",
+      "description": "Набљудување објекти или површини без непосреден контакт, на пример со сателитски сензори.",
+      "rubric": "earth",
+      "source": "climate",
+      "keywords": "сателит"
+    },
+    {
+      "id": "poim-24",
+      "type": "term",
+      "name": "Демографија",
+      "group": "social",
+      "description": "Ги изучува структурата, распределбата и промените на населението, вклучувајќи раѓања, смртност и миграции.",
+      "rubric": "civilization",
+      "source": "social",
+      "keywords": "население"
+    },
+    {
+      "id": "poim-25",
+      "type": "term",
+      "name": "Динамика",
+      "group": "natural",
+      "description": "Дел од механиката што ја проучува врската меѓу силите и движењето.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "движење"
+    },
+    {
+      "id": "poim-26",
+      "type": "term",
+      "name": "Ѓубрење",
+      "group": "agriculture",
+      "description": "Внесување хранливи состојки во почва или растителен систем за поддршка на растот, со внимание на екологијата.",
+      "rubric": "earth",
+      "source": "bio",
+      "keywords": "почв"
+    },
+    {
+      "id": "poim-27",
+      "type": "term",
+      "name": "Еволуција",
+      "group": "natural",
+      "description": "Промена на наследните својства во популации низ генерации преку повеќе механизми, вклучувајќи природна селекција.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "еволуц"
+    },
+    {
+      "id": "poim-28",
+      "type": "term",
+      "name": "Егзопланета",
+      "group": "natural",
+      "description": "Планета што се наоѓа надвор од Сончевиот систем.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "планети"
+    },
+    {
+      "id": "poim-29",
+      "type": "term",
+      "name": "Екологија",
+      "group": "natural",
+      "description": "Ги изучува односите меѓу организмите и нивната животна средина.",
+      "rubric": "earth",
+      "source": "bio",
+      "keywords": "екосистем"
+    },
+    {
+      "id": "poim-30",
+      "type": "term",
+      "name": "Електрон",
+      "group": "natural",
+      "description": "Елементарна честичка со негативен електричен полнеж, присутна во атомите и електричните процеси.",
+      "rubric": "physics",
+      "source": "chem",
+      "keywords": "електрон"
+    },
+    {
+      "id": "poim-31",
+      "type": "term",
+      "name": "Ентропија",
+      "group": "natural",
+      "description": "Термодинамичка величина поврзана со распределбата на енергијата и бројот на достапни микросостојби.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "ентропија"
+    },
+    {
+      "id": "poim-32",
+      "type": "term",
+      "name": "Епидемиологија",
+      "group": "health",
+      "description": "Го проучува распределувањето и факторите на здравствени состојби во популации.",
+      "rubric": "biology",
+      "source": "anatomy",
+      "keywords": "здравје"
+    },
+    {
+      "id": "poim-33",
+      "type": "term",
+      "name": "Животна средина",
+      "group": "natural",
+      "description": "Физичките, хемиските и биолошките услови во кои живеат организмите.",
+      "rubric": "earth",
+      "source": "climate",
+      "keywords": "климат"
+    },
+    {
+      "id": "poim-34",
+      "type": "term",
+      "name": "Животен циклус",
+      "group": "natural",
+      "description": "Редослед на развојни фази што организмот ги поминува низ животот и размножувањето.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "клетка"
+    },
+    {
+      "id": "poim-35",
+      "type": "term",
+      "name": "Забрзување",
+      "group": "natural",
+      "description": "Стапка на промена на брзината во однос на времето; мерна единица m/s².",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "забрзување"
+    },
+    {
+      "id": "poim-36",
+      "type": "term",
+      "name": "Земјотрес",
+      "group": "natural",
+      "description": "Тресење на земјата предизвикано од нагло ослободување енергија во внатрешноста, најчесто долж раседи.",
+      "rubric": "earth",
+      "source": "earth",
+      "keywords": "земјотрес"
+    },
+    {
+      "id": "poim-37",
+      "type": "term",
+      "name": "Зоологија",
+      "group": "natural",
+      "description": "Биолошка дисциплина што ги проучува животните, нивниот развој, екологија и еволуција.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "животни"
+    },
+    {
+      "id": "poim-38",
+      "type": "term",
+      "name": "Ѕвезда",
+      "group": "natural",
+      "description": "Масивно самогравитирачко небесно тело кое во активна фаза создава енергија преку нуклеарна фузија.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "ѕвезди"
+    },
+    {
+      "id": "poim-39",
+      "type": "term",
+      "name": "Ѕвездена еволуција",
+      "group": "natural",
+      "description": "Промените што ѕвездата ги поминува од создавањето до крајната состојба; масата е клучен фактор.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "ѕвезди"
+    },
+    {
+      "id": "poim-40",
+      "type": "term",
+      "name": "Имунитет",
+      "group": "health",
+      "description": "Збир на механизми со кои организмот препознава и реагира на инфекции и други закани.",
+      "rubric": "biology",
+      "source": "anatomy",
+      "keywords": "имунитет"
+    },
+    {
+      "id": "poim-41",
+      "type": "term",
+      "name": "Индукција",
+      "group": "natural",
+      "description": "Логички метод што од повеќе конкретни набљудувања извлекува општо, но не нужно сигурно, тврдење.",
+      "rubric": "experiments",
+      "source": "measure",
+      "keywords": "набљудување"
+    },
+    {
+      "id": "poim-42",
+      "type": "term",
+      "name": "Инфлација",
+      "group": "social",
+      "description": "Во економијата, општо зголемување на ценовното ниво низ време; се разликува од космолошката инфлација.",
+      "rubric": "civilization",
+      "source": "econ",
+      "keywords": "економија"
+    },
+    {
+      "id": "poim-43",
+      "type": "term",
+      "name": "Инфраструктура",
+      "group": "engineering",
+      "description": "Основни физички и дигитални системи што овозможуваат функционирање на заедници, услуги и стопанство.",
+      "rubric": "tech",
+      "source": "oecd",
+      "keywords": "технологија"
+    },
+    {
+      "id": "poim-44",
+      "type": "term",
+      "name": "Јадро на атом",
+      "group": "natural",
+      "description": "Централниот дел на атомот во кој се протоните и, освен кај најчестиот изотоп на водород, неутроните.",
+      "rubric": "physics",
+      "source": "chem",
+      "keywords": "атом"
+    },
+    {
+      "id": "poim-45",
+      "type": "term",
+      "name": "Јон",
+      "group": "natural",
+      "description": "Атом или молекула со нето електричен полнеж поради загуба или добивање електрони.",
+      "rubric": "physics",
+      "source": "chem",
+      "keywords": "јон"
+    },
+    {
+      "id": "poim-46",
+      "type": "term",
+      "name": "Јазик",
+      "group": "humanities",
+      "description": "Систем на знаци и правила за создавање и пренесување значење, проучуван од лингвистиката.",
+      "rubric": "civilization",
+      "source": "oecd",
+      "keywords": "писмо"
+    },
+    {
+      "id": "poim-47",
+      "type": "term",
+      "name": "Квантна механика",
+      "group": "natural",
+      "description": "Теорија што ги опишува физичките системи на атомска и субатомска скала, со квантни состојби и веројатности.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "квант"
+    },
+    {
+      "id": "poim-48",
+      "type": "term",
+      "name": "Клетка",
+      "group": "natural",
+      "description": "Основна структурна и функционална единица на жив организам.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "клетка"
+    },
+    {
+      "id": "poim-49",
+      "type": "term",
+      "name": "Клима",
+      "group": "natural",
+      "description": "Долгорочни статистички својства на временските услови за одредено подрачје или планетата.",
+      "rubric": "earth",
+      "source": "climate",
+      "keywords": "клима"
+    },
+    {
+      "id": "poim-50",
+      "type": "term",
+      "name": "Космологија",
+      "group": "natural",
+      "description": "Го проучува потеклото, структурата, еволуцијата и големите својства на вселената.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "космичк"
+    },
+    {
+      "id": "poim-51",
+      "type": "term",
+      "name": "Корелација",
+      "group": "natural",
+      "description": "Статистичка поврзаност на променливи; сама по себе не докажува причинско-последична врска.",
+      "rubric": "experiments",
+      "source": "math",
+      "keywords": "корелација"
+    },
+    {
+      "id": "poim-52",
+      "type": "term",
+      "name": "Лабораторија",
+      "group": "method",
+      "description": "Организирана средина или систем за контролирано набљудување, мерење, експериментирање и истражување.",
+      "rubric": "experiments",
+      "source": "measure",
+      "keywords": "лабораторија"
+    },
+    {
+      "id": "poim-53",
+      "type": "term",
+      "name": "Ласер",
+      "group": "engineering",
+      "description": "Извор на светлина создадена преку стимулирана емисија, често со висока кохерентност и тесен сноп.",
+      "rubric": "tech",
+      "source": "physics",
+      "keywords": "светлина"
+    },
+    {
+      "id": "poim-54",
+      "type": "term",
+      "name": "Лингвистика",
+      "group": "humanities",
+      "description": "Научно изучување на структурата, употребата, потеклото и развојот на јазиците.",
+      "rubric": "civilization",
+      "source": "oecd",
+      "keywords": "јазик"
+    },
+    {
+      "id": "poim-55",
+      "type": "term",
+      "name": "Литосфера",
+      "group": "natural",
+      "description": "Цврстиот надворешен слој на Земјата, составен од кората и горниот цврст дел на мантијата.",
+      "rubric": "earth",
+      "source": "earth",
+      "keywords": "земј"
+    },
+    {
+      "id": "poim-56",
+      "type": "term",
+      "name": "Љуска",
+      "group": "natural",
+      "description": "Заштитен надворешен слој кај различни организми или биолошки структури; составот варира според видот.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "организам"
+    },
+    {
+      "id": "poim-57",
+      "type": "term",
+      "name": "Магнетизам",
+      "group": "natural",
+      "description": "Физички појави поврзани со магнетни полиња, движење електрични полнежи и магнетни моменти.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "магнет"
+    },
+    {
+      "id": "poim-58",
+      "type": "term",
+      "name": "Машинско учење",
+      "group": "engineering",
+      "description": "Методи со кои компјутерски модели учат обрасци од податоци за да предвидуваат, класифицираат или генерираат.",
+      "rubric": "tech",
+      "source": "ai",
+      "keywords": "машинско учење"
+    },
+    {
+      "id": "poim-59",
+      "type": "term",
+      "name": "Метаболизам",
+      "group": "natural",
+      "description": "Вкупност на хемиските реакции што овозможуваат одржување, раст и преобразба на енергијата во организмите.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "метабол"
+    },
+    {
+      "id": "poim-60",
+      "type": "term",
+      "name": "Микробиом",
+      "group": "natural",
+      "description": "Заедница на микроорганизми и нивниот генетски и функционален контекст во одредена средина.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "микробиом"
+    },
+    {
+      "id": "poim-61",
+      "type": "term",
+      "name": "Молекула",
+      "group": "natural",
+      "description": "Две или повеќе атомски јадра со поврзани електрони што образуваат дискретна хемиска целина.",
+      "rubric": "physics",
+      "source": "chem",
+      "keywords": "молекула"
+    },
+    {
+      "id": "poim-62",
+      "type": "term",
+      "name": "Метеорологија",
+      "group": "natural",
+      "description": "Ги изучува атмосферата, временските појави и нивните физички процеси.",
+      "rubric": "earth",
+      "source": "climate",
+      "keywords": "облаци"
+    },
+    {
+      "id": "poim-63",
+      "type": "term",
+      "name": "Набљудување",
+      "group": "method",
+      "description": "Систематско прибирање информации за појава без нужно намерно да се менуваат условите.",
+      "rubric": "experiments",
+      "source": "measure",
+      "keywords": "набљудување"
+    },
+    {
+      "id": "poim-64",
+      "type": "term",
+      "name": "Наноматеријал",
+      "group": "engineering",
+      "description": "Материјал со релевантна структура на нанометарска скала, чијшто одговор може да се разликува од масивниот материјал.",
+      "rubric": "tech",
+      "source": "chem",
+      "keywords": "материјал"
+    },
+    {
+      "id": "poim-65",
+      "type": "term",
+      "name": "Неутрино",
+      "group": "natural",
+      "description": "Елементарна честичка без електричен полнеж што мошне слабо интерагира со материјата.",
+      "rubric": "physics",
+      "source": "astro",
+      "keywords": "неутрино"
+    },
+    {
+      "id": "poim-66",
+      "type": "term",
+      "name": "Невронаука",
+      "group": "health",
+      "description": "Го изучува нервниот систем, мозокот, сигналите и механизмите на однесување.",
+      "rubric": "biology",
+      "source": "anatomy",
+      "keywords": "нерв"
+    },
+    {
+      "id": "poim-67",
+      "type": "term",
+      "name": "Њутн",
+      "group": "natural",
+      "description": "Меѓународна мерна единица за сила; 1 N = 1 kg·m/s², именувана по Исак Њутн.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "сила"
+    },
+    {
+      "id": "poim-68",
+      "type": "term",
+      "name": "Океанографија",
+      "group": "natural",
+      "description": "Ги изучува физичките, хемиските, геолошките и биолошките својства на океаните.",
+      "rubric": "earth",
+      "source": "climate",
+      "keywords": "океан"
+    },
+    {
+      "id": "poim-69",
+      "type": "term",
+      "name": "Опсерваторија",
+      "group": "method",
+      "description": "Установа, инструмент или истражувачки систем за систематски набљудувања на одредени појави.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "телескоп"
+    },
+    {
+      "id": "poim-70",
+      "type": "term",
+      "name": "Оптика",
+      "group": "natural",
+      "description": "Ги изучува светлината, нејзиното ширење и интеракцијата со материјата.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "светлина леќа"
+    },
+    {
+      "id": "poim-71",
+      "type": "term",
+      "name": "Орбита",
+      "group": "natural",
+      "description": "Траекторија на тело под влијание на гравитацијата, на пример планета околу ѕвезда.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "орбита"
+    },
+    {
+      "id": "poim-72",
+      "type": "term",
+      "name": "Палеонтологија",
+      "group": "natural",
+      "description": "Го изучува животот во минатото преку фосили и геолошки контекст.",
+      "rubric": "earth",
+      "source": "earth",
+      "keywords": "фосил"
+    },
+    {
+      "id": "poim-73",
+      "type": "term",
+      "name": "Планета",
+      "group": "natural",
+      "description": "Небесно тело со доволна маса за приближно сферична форма; критериумите за планети варираат меѓу Сончевиот и други системи.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "планета"
+    },
+    {
+      "id": "poim-74",
+      "type": "term",
+      "name": "Протеин",
+      "group": "natural",
+      "description": "Биомолекула составена од синџири аминокиселини, со многубројни структурни, ензимски и регулаторни функции.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "протеин"
+    },
+    {
+      "id": "poim-75",
+      "type": "term",
+      "name": "Пулсар",
+      "group": "natural",
+      "description": "Брзо ротирачка неутронска ѕвезда чие насочено зрачење се детектира како периодични пулсови.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "пулсар"
+    },
+    {
+      "id": "poim-76",
+      "type": "term",
+      "name": "Природна селекција",
+      "group": "natural",
+      "description": "Процес во кој наследните особини поврзани со различен репродуктивен успех ја менуваат зачестеноста во популацијата.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "еволуц"
+    },
+    {
+      "id": "poim-77",
+      "type": "term",
+      "name": "Реакција",
+      "group": "natural",
+      "description": "Во хемијата, процес во кој почетните супстанции се преобразуваат во други преку промена на хемиски врски.",
+      "rubric": "physics",
+      "source": "chem",
+      "keywords": "хемија"
+    },
+    {
+      "id": "poim-78",
+      "type": "term",
+      "name": "Релативност",
+      "group": "natural",
+      "description": "Ајнштајнови теории за простор, време, движење и гравитација (специјална и општа релативност).",
+      "rubric": "physics",
+      "source": "astro",
+      "keywords": "релативност гравитација"
+    },
+    {
+      "id": "poim-79",
+      "type": "term",
+      "name": "Роботика",
+      "group": "engineering",
+      "description": "Развој на машини со сензори, управување и механички дејства, кои можат да вршат физички задачи.",
+      "rubric": "tech",
+      "source": "oecd",
+      "keywords": "роботика"
+    },
+    {
+      "id": "poim-80",
+      "type": "term",
+      "name": "Репродуцибилност",
+      "group": "method",
+      "description": "Можност независно да се повтори анализа со истите податоци и јасно документирани методи и да се добие споредлив резултат.",
+      "rubric": "experiments",
+      "source": "measure",
+      "keywords": "отворени податоци"
+    },
+    {
+      "id": "poim-81",
+      "type": "term",
+      "name": "Сателит",
+      "group": "engineering",
+      "description": "Природно или вештачко тело што орбитира околу друго небесно тело; вештачките сателити служат и за мерења.",
+      "rubric": "earth",
+      "source": "climate",
+      "keywords": "сателит"
+    },
+    {
+      "id": "poim-82",
+      "type": "term",
+      "name": "Сензор",
+      "group": "engineering",
+      "description": "Уред што детектира физичка, хемиска или друга величина и ја претвора во сигнал.",
+      "rubric": "tech",
+      "source": "oecd",
+      "keywords": "сензор"
+    },
+    {
+      "id": "poim-83",
+      "type": "term",
+      "name": "Сила",
+      "group": "natural",
+      "description": "Интеракција што може да ја промени брзината или деформацијата на тело; кај класичната механика нето-силата е поврзана со забрзувањето.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "сила"
+    },
+    {
+      "id": "poim-84",
+      "type": "term",
+      "name": "Симулација",
+      "group": "method",
+      "description": "Изведување модел на систем со цел да се истражи неговото однесување под зададени услови.",
+      "rubric": "experiments",
+      "source": "measure",
+      "keywords": "симулација"
+    },
+    {
+      "id": "poim-85",
+      "type": "term",
+      "name": "Статистика",
+      "group": "natural",
+      "description": "Методи за собирање, анализа, интерпретација и прикажување на податоци и несигурност.",
+      "rubric": "experiments",
+      "source": "math",
+      "keywords": "несигурност"
+    },
+    {
+      "id": "poim-86",
+      "type": "term",
+      "name": "Темна материја",
+      "group": "natural",
+      "description": "Хипотетизиран облик материја што не е директно видлив преку светлина, но чии гравитациски ефекти се мерат.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "темна материја"
+    },
+    {
+      "id": "poim-87",
+      "type": "term",
+      "name": "Темна енергија",
+      "group": "natural",
+      "description": "Назив за непознатата компонента или механизам поврзан со забрзаното космичко ширење.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "темна енергија"
+    },
+    {
+      "id": "poim-88",
+      "type": "term",
+      "name": "Термодинамика",
+      "group": "natural",
+      "description": "Ги изучува енергијата, топлината, работата и макроскопските состојби на системите.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "ентропија"
+    },
+    {
+      "id": "poim-89",
+      "type": "term",
+      "name": "Транзит",
+      "group": "natural",
+      "description": "Премин на небесно тело пред видливиот диск на друго; падот на сјајот може да открие егзопланета.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "планети транзит"
+    },
+    {
+      "id": "poim-90",
+      "type": "term",
+      "name": "Ќеркини клетки",
+      "group": "natural",
+      "description": "Клетките што настануваат по делбата на една родителска клетка.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "клетка"
+    },
+    {
+      "id": "poim-91",
+      "type": "term",
+      "name": "Ултравиолетово зрачење",
+      "group": "natural",
+      "description": "Електромагнетно зрачење со пократки бранови должини од видливата виолетова светлина.",
+      "rubric": "physics",
+      "source": "astro",
+      "keywords": "зрачење"
+    },
+    {
+      "id": "poim-92",
+      "type": "term",
+      "name": "Универзум",
+      "group": "natural",
+      "description": "Вкупност на физичкото простор-време, материја, енергија и закони; набљудливиот универзум е ограничен со можностите за сигнал.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "вселена"
+    },
+    {
+      "id": "poim-93",
+      "type": "term",
+      "name": "Фотон",
+      "group": "natural",
+      "description": "Квант на електромагнетното поле што ја носи енергијата и импулсот на светлината.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "светлина"
+    },
+    {
+      "id": "poim-94",
+      "type": "term",
+      "name": "Фотосинтеза",
+      "group": "natural",
+      "description": "Процес во кој некои организми користат светлинска енергија за создавање хемиски соединенија.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "фотосинтез"
+    },
+    {
+      "id": "poim-95",
+      "type": "term",
+      "name": "Фосил",
+      "group": "natural",
+      "description": "Зачуван остаток или трага од поранешен организам во геолошкиот запис.",
+      "rubric": "earth",
+      "source": "earth",
+      "keywords": "фосил"
+    },
+    {
+      "id": "poim-96",
+      "type": "term",
+      "name": "Хемија",
+      "group": "natural",
+      "description": "Наука за составот, структурата, својствата и преобразбите на материјата.",
+      "rubric": "physics",
+      "source": "chem",
+      "keywords": "хемија"
+    },
+    {
+      "id": "poim-97",
+      "type": "term",
+      "name": "Хипотеза",
+      "group": "method",
+      "description": "Проверливо претпоставено објаснување или предвидување што може да се тестира со докази.",
+      "rubric": "experiments",
+      "source": "measure",
+      "keywords": "хипотеза"
+    },
+    {
+      "id": "poim-98",
+      "type": "term",
+      "name": "Хромозом",
+      "group": "natural",
+      "description": "Организирана структура од ДНК и поврзани протеини што носи генетска информација.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "генет"
+    },
+    {
+      "id": "poim-99",
+      "type": "term",
+      "name": "Црна дупка",
+      "group": "natural",
+      "description": "Област на простор-времето со хоризонт на настани од чија внатрешност светлината не може да излезе кон далечен набљудувач.",
+      "rubric": "astronomy",
+      "source": "astro",
+      "keywords": "црна дупка"
+    },
+    {
+      "id": "poim-100",
+      "type": "term",
+      "name": "Циклон",
+      "group": "natural",
+      "description": "Голем атмосферски систем со циркулација околу подрачје со низок притисок.",
+      "rubric": "earth",
+      "source": "climate",
+      "keywords": "атмосфер"
+    },
+    {
+      "id": "poim-101",
+      "type": "term",
+      "name": "Честичка",
+      "group": "natural",
+      "description": "Мал физички ентитет опишан со својства како маса, полнеж и квантна состојба; може да биде елементарен или составен.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "честичка"
+    },
+    {
+      "id": "poim-102",
+      "type": "term",
+      "name": "Џул",
+      "group": "natural",
+      "description": "SI единица за енергија или работа; 1 J = 1 N·m.",
+      "rubric": "physics",
+      "source": "physics",
+      "keywords": "енергија"
+    },
+    {
+      "id": "poim-103",
+      "type": "term",
+      "name": "Шум",
+      "group": "method",
+      "description": "Несакани или случајни варијации во сигналот што можат да ја отежнат детекцијата на вистинска појава.",
+      "rubric": "experiments",
+      "source": "measure",
+      "keywords": "мерење"
+    },
+    {
+      "id": "poim-104",
+      "type": "term",
+      "name": "Шумарство",
+      "group": "agriculture",
+      "description": "Наука и практика на одржливо управување, обновување и истражување на шумите.",
+      "rubric": "earth",
+      "source": "climate",
+      "keywords": "шуми"
+    },
+    {
+      "id": "poim-105",
+      "type": "term",
+      "name": "Антропологија",
+      "group": "social",
+      "description": "Ги изучува луѓето, нивните култури, општествени односи и биолошки варијации низ време.",
+      "rubric": "civilization",
+      "source": "social",
+      "keywords": "цивилизации"
+    },
+    {
+      "id": "poim-106",
+      "type": "term",
+      "name": "Апстракција",
+      "group": "natural",
+      "description": "Издвојување релевантни својства од конкретни примери за создавање општ модел или концепт.",
+      "rubric": "physics",
+      "source": "math",
+      "keywords": "математика"
+    },
+    {
+      "id": "poim-107",
+      "type": "term",
+      "name": "Биоинформатика",
+      "group": "engineering",
+      "description": "Ги комбинира биологијата, статистиката и информатиката за анализа на молекуларни и други биолошки податоци.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "вештачка интелигенција протеин"
+    },
+    {
+      "id": "poim-108",
+      "type": "term",
+      "name": "Геоматика",
+      "group": "engineering",
+      "description": "Интердисциплинарна област за собирање, обработка и анализа на просторно референцирани податоци.",
+      "rubric": "earth",
+      "source": "climate",
+      "keywords": "сателит"
+    },
+    {
+      "id": "poim-109",
+      "type": "term",
+      "name": "Контролна група",
+      "group": "method",
+      "description": "Референтна група во експеримент за споредување на ефектот од испитуваната промена.",
+      "rubric": "experiments",
+      "source": "measure",
+      "keywords": "контрол"
+    },
+    {
+      "id": "poim-110",
+      "type": "term",
+      "name": "Когниција",
+      "group": "social",
+      "description": "Ментални процеси на перцепција, паметење, учење, размислување и решавање проблеми.",
+      "rubric": "civilization",
+      "source": "psych",
+      "keywords": "психолог"
+    },
+    {
+      "id": "poim-111",
+      "type": "term",
+      "name": "Микроскопија",
+      "group": "natural",
+      "description": "Методи за набљудување структури премали за непосредно да се разликуваат со голо око.",
+      "rubric": "biology",
+      "source": "bio",
+      "keywords": "клетка"
+    },
+    {
+      "id": "poim-112",
+      "type": "term",
+      "name": "Нуклеарна фузија",
+      "group": "natural",
+      "description": "Спојување атомски јадра во потешки јадра, при што во одредени реакции се ослободува енергија.",
+      "rubric": "physics",
+      "source": "astro",
+      "keywords": "ѕвезди"
+    },
+    {
+      "id": "poim-113",
+      "type": "term",
+      "name": "Перовскит",
+      "group": "engineering",
+      "description": "Тип кристална структура и семејство материјали со ист или сроден распоред, применливи на пример во соларни ќелии.",
+      "rubric": "tech",
+      "source": "chem",
+      "keywords": "перовскит"
+    },
+    {
+      "id": "poim-114",
+      "type": "term",
+      "name": "Пиролиза",
+      "group": "engineering",
+      "description": "Топлинско разградување материјал при ограничено или отсутно присуство на кислород.",
+      "rubric": "tech",
+      "source": "chem",
+      "keywords": "материјал"
+    },
+    {
+      "id": "poim-115",
+      "type": "term",
+      "name": "3D печатење",
+      "group": "engineering",
+      "description": "Адитивно производство во кое предмет се создава од дигитален модел преку последователно додавање материјал.",
+      "rubric": "tech",
+      "source": "oecd",
+      "keywords": "тридимензионално печатење"
+    },
+    {
+      "id": "poim-116",
+      "type": "term",
+      "name": "Податочна наука",
+      "group": "engineering",
+      "description": "Работа со податоци преку статистика, пресметување, модели и интерпретација за одговор на конкретни прашања.",
+      "rubric": "tech",
+      "source": "math",
+      "keywords": "податоци"
+    },
+    {
+      "id": "poim-117",
+      "type": "term",
+      "name": "Клиничко испитување",
+      "group": "health",
+      "description": "Планирано истражување со луѓе за процена на медицинска интервенција, според етички и научни стандарди.",
+      "rubric": "biology",
+      "source": "oecd",
+      "keywords": "клинички"
+    },
+    {
+      "id": "poim-118",
+      "type": "term",
+      "name": "Почвознание",
+      "group": "agriculture",
+      "description": "Ги изучува составот, својствата, создавањето и биолошките процеси во почвата.",
+      "rubric": "earth",
+      "source": "bio",
+      "keywords": "почва"
+    },
+    {
+      "id": "poim-119",
+      "type": "term",
+      "name": "Радиојаглеродно датирање",
+      "group": "humanities",
+      "description": "Процена на староста на некогаш жив материјал со мерење на уделот на радиоактивниот изотоп јаглерод-14 и калибрација.",
+      "rubric": "civilization",
+      "source": "oecd",
+      "keywords": "историја"
+    },
+    {
+      "id": "poim-120",
+      "type": "term",
+      "name": "Семантика",
+      "group": "humanities",
+      "description": "Ги изучува значењата на зборовите, речениците и други јазични знаци.",
+      "rubric": "civilization",
+      "source": "oecd",
+      "keywords": "јазик"
+    },
+    {
+      "id": "poim-121",
+      "type": "term",
+      "name": "Теорија",
+      "group": "method",
+      "description": "Во науката, добро поткрепена рамка на објаснување со проверливи последици; не е исто што и непроверена претпоставка.",
+      "rubric": "experiments",
+      "source": "measure",
+      "keywords": "хипотеза"
+    }
+  ]
+}
