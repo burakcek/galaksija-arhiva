@@ -304,10 +304,16 @@
     "month": "април",
     "filename": "Broj-13-April-1973_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-13-April-1973_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Мисијата Viking и потрагата по живот на Марс; Коперник и промената на сликата за небото; прецизно мерење на времето.",
+    "topics": [
+      "Марс",
+      "Историја на астрономијата",
+      "Мерење време"
+    ],
+    "pages": "печатени страници според содржината: 14, 20, 42",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-13-April-1973_compressed.pdf#page=3"
   },
   {
     "id": "14",
@@ -316,10 +322,16 @@
     "month": "мај",
     "filename": "Broj-14-Maj-1973_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-14-Maj-1973_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Skylab како лабораторија во орбита; историска хипотеза за супернова поврзана со исчезнувањето на диносаурусите. Последново е тема за научна проверка, не потврден факт.",
+    "topics": [
+      "Skylab",
+      "Супернови",
+      "Изумирање"
+    ],
+    "pages": "печатени страници според содржината: 7, 16, 32",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-14-Maj-1973_compressed.pdf#page=3"
   },
   {
     "id": "15",
@@ -328,10 +340,17 @@
     "month": "јуни",
     "filename": "Broj-15-Jun-1973_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-15-Jun-1973_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Телескопот на Кит Пик, подготовката за првата посета на Меркур, потрага по фундаментална структура на просторот и идеи за живот на Месечината.",
+    "topics": [
+      "Телескопи",
+      "Меркур",
+      "Фундаментална физика",
+      "Месечина"
+    ],
+    "pages": "печатени страници според содржината: 16, 19, 36, 40",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-15-Jun-1973_compressed.pdf#page=3"
   },
   {
     "id": "16",
@@ -340,10 +359,16 @@
     "month": "јули–август",
     "filename": "Broj-16-Jul-avgust-1973_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-16-Jul-avgust-1973_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Астрономијата како истражувачка детективска работа и меѓународна соработка во вселенските мисии; современа генетика.",
+    "topics": [
+      "Астрономија",
+      "Вселенска соработка",
+      "Генетика"
+    ],
+    "pages": "печатени страници според содржината: 16, 18, 42",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-16-Jul-avgust-1973_compressed.pdf#page=3"
   },
   {
     "id": "17",
@@ -352,10 +377,16 @@
     "month": "септември",
     "filename": "Broj-17-Septembar-1973.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-17-Septembar-1973.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Развој на астрономијата и радиоастрономијата, истражувања на Марс и физика на електричната енергија. OCR на индексот е со намалена читливост.",
+    "topics": [
+      "Радиоастрономија",
+      "Марс",
+      "Физика"
+    ],
+    "pages": "печатени страници според содржината: 18, 22, 25",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-17-Septembar-1973.pdf#page=3"
   },
   {
     "id": "18",
@@ -364,10 +395,16 @@
     "month": "октомври",
     "filename": "Broj-18-Oktobar-1973_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-18-Oktobar-1973_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Возраст на Сончевиот систем, вселенски летови, лабораториски истражувања на потеклото на животот и ласерска технологија.",
+    "topics": [
+      "Сончев систем",
+      "Абиогенеза",
+      "Ласери"
+    ],
+    "pages": "печатени страници според содржината: 16, 38, 55",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-18-Oktobar-1973_compressed.pdf#page=3"
   },
   {
     "id": "19",
@@ -376,10 +413,15 @@
     "month": "ноември",
     "filename": "Broj-19-Novembar-1973.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-19-Novembar-1973.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Други планетарни системи пред современата ера на потврдените егзопланети; сателити во служба на Земјата. Оригиналното научно тврдење допрва се чита.",
+    "topics": [
+      "Егзопланети",
+      "Сателити"
+    ],
+    "pages": "печатени страници според содржината: 15, 20",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-19-Novembar-1973.pdf#page=3"
   },
   {
     "id": "20",
@@ -388,10 +430,16 @@
     "month": "декември",
     "filename": "Broj-20-Decembar-1973_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-20-Decembar-1973_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Внатрешноста на Месечината, хипотези за необични сигнали од вселената и релативистичка дилатација на времето.",
+    "topics": [
+      "Месечина",
+      "Сигнали",
+      "Релативност"
+    ],
+    "pages": "печатени страници според содржината: 14, 34, 38",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-20-Decembar-1973_compressed.pdf#page=3"
   },
   {
     "id": "21",
@@ -400,10 +448,16 @@
     "month": "јануари",
     "filename": "Broj-21-Januar-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-21-Januar-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Портрет на Никола Тесла, границите на вселената и тогашни размислувања за вештачки разум.",
+    "topics": [
+      "Космологија",
+      "Историја на науката",
+      "Вештачка интелигенција"
+    ],
+    "pages": "печатени страници според содржината: 4, 16",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-21-Januar-1974_compressed.pdf#page=3"
   },
   {
     "id": "22",
@@ -412,10 +466,16 @@
     "month": "февруари",
     "filename": "Broj-22-Februar-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-22-Februar-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Мисијата Сојуз-13, кометата Кохутек и хипотези за физички појави.",
+    "topics": [
+      "Комети",
+      "Астронаутика",
+      "Физика"
+    ],
+    "pages": "печатени страници според содржината: 12, 18, 34",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-22-Februar-1974_compressed.pdf#page=3"
   },
   {
     "id": "23",
@@ -424,10 +484,16 @@
     "month": "март",
     "filename": "Broj-23-Mart-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-23-Mart-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Постаполонска астронаутика, мисии кон Марс и временскиот хоризонт на универзумот; рани концепти за потекло на животот.",
+    "topics": [
+      "Космологија",
+      "Марс",
+      "Абиогенеза"
+    ],
+    "pages": "печатени страници според содржината: 10, 12, 15, 40",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-23-Mart-1974_compressed.pdf#page=3"
   },
   {
     "id": "24",
@@ -436,10 +502,16 @@
     "month": "април",
     "filename": "Broj-24-April-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-24-April-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Skylab, природата на Јупитер и егзобиологија, како и развојот на физичките идеи од Њутн до Ајнштајн.",
+    "topics": [
+      "Јупитер",
+      "Егзобиологија",
+      "Релативност"
+    ],
+    "pages": "печатени страници според содржината: 16, 22, 44, 48",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-24-April-1974_compressed.pdf#page=3"
   },
   {
     "id": "25",
@@ -448,10 +520,17 @@
     "month": "мај",
     "filename": "Broj-25-Maj-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-25-Maj-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Мисии од Меркур до Сатурн, големите планети, метеорити како можни носители на органски материјал и анти-материја; хипотезите бараат проверка.",
+    "topics": [
+      "Планети",
+      "Метеорити",
+      "Антиматерија",
+      "Абиогенеза"
+    ],
+    "pages": "печатени страници според содржината: 18, 22, 26",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-25-Maj-1974_compressed.pdf#page=3"
   },
   {
     "id": "26",
@@ -460,10 +539,16 @@
     "month": "јуни",
     "filename": "Broj-26-Jun-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-26-Jun-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Набљудување на жешка планета, меѓународна вселенска соработка и физика на плазмата.",
+    "topics": [
+      "Планети",
+      "Вселенска соработка",
+      "Плазма"
+    ],
+    "pages": "печатени страници според содржината: 14, 18, 48",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-26-Jun-1974_compressed.pdf#page=3"
   },
   {
     "id": "27",
@@ -472,10 +557,17 @@
     "month": "јули",
     "filename": "Broj-27-Jul-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-27-Jul-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Научни истражувања во тогашна СР Македонија, летови и набљудувања на комети, ѕвездена активност и хипотези за потеклото на животот.",
+    "topics": [
+      "Комети",
+      "Ѕвезди",
+      "Абиогенеза",
+      "Македонија"
+    ],
+    "pages": "печатени страници според содржината: 10, 15, 44",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-27-Jul-1974_compressed.pdf#page=3"
   },
   {
     "id": "28",
@@ -484,10 +576,16 @@
     "month": "август",
     "filename": "Broj-28-Avgust-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-28-Avgust-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Возраст на елементите во вселената, орбиталната станица Салјут-3 и физичка врска меѓу микросветот и галаксиите.",
+    "topics": [
+      "Нуклеосинтеза",
+      "Космологија",
+      "Фундаментална физика"
+    ],
+    "pages": "печатени страници според содржината: 12, 16, 40",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-28-Avgust-1974_compressed.pdf#page=3"
   },
   {
     "id": "29",
@@ -496,10 +594,16 @@
     "month": "септември",
     "filename": "Broj-29-Septembar-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-29-Septembar-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Вселенски транспорт, односот човек–космос, роботизирани технологии и физичка тема за искористување на ѕвездената енергија.",
+    "topics": [
+      "Астронаутика",
+      "Космологија",
+      "Енергија"
+    ],
+    "pages": "печатени страници според содржината: 15, 18, 56",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-29-Septembar-1974_compressed.pdf#page=3"
   },
   {
     "id": "30",
@@ -508,10 +612,16 @@
     "month": "октомври",
     "filename": "Broj-30-Oktobar-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-30-Oktobar-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Животниот циклус на ѕвездите, енергија за космонаути, идеи за населување на Месечината и тајната на космичките зраци.",
+    "topics": [
+      "Ѕвездена еволуција",
+      "Космички зраци",
+      "Месечина"
+    ],
+    "pages": "печатени страници според содржината: 16, 20, 36, 38",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-30-Oktobar-1974_compressed.pdf#page=3"
   },
   {
     "id": "31",
@@ -520,10 +630,16 @@
     "month": "ноември",
     "filename": "Broj-31-Novembar-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-31-Novembar-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Меѓуѕвездени летови, вештачка гравитација и материјали; дел од бројот е футуролошки.",
+    "topics": [
+      "Астронаутика",
+      "Вештачка гравитација",
+      "Материјали"
+    ],
+    "pages": "печатени страници според содржината: 8, 16, 52",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-31-Novembar-1974_compressed.pdf#page=3"
   },
   {
     "id": "32",
@@ -532,10 +648,16 @@
     "month": "декември",
     "filename": "Broj-32-Decembar-1974_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-32-Decembar-1974_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Истражувањето на Јупитер и вселенски летови; покрај нив се претставени теми за експериментална биологија и хемија.",
+    "topics": [
+      "Јупитер",
+      "Астронаутика",
+      "Хемија"
+    ],
+    "pages": "печатени страници според содржината: 15, 20, 42",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-32-Decembar-1974_compressed.pdf#page=3"
   },
   {
     "id": "33",
@@ -544,10 +666,16 @@
     "month": "јануари",
     "filename": "Broj-33-Januar-1975_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-33-Januar-1975_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Долгорочната иднина на Земјата, електричен погон за долги вселенски летови и физика на микросветот.",
+    "topics": [
+      "Земја",
+      "Електричен погон",
+      "Физика"
+    ],
+    "pages": "печатени страници според содржината: 14, 18, 38",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-33-Januar-1975_compressed.pdf#page=3"
   },
   {
     "id": "34",
@@ -556,10 +684,16 @@
     "month": "февруари",
     "filename": "Broj-34-Februar-1975_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-34-Februar-1975_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Дрвјата како архивски записи за вселенски појави, истражување од Јупитер кон Сатурн и историја на изгубени научни откритија.",
+    "topics": [
+      "Дендрохронологија",
+      "Планети",
+      "Историја на науката"
+    ],
+    "pages": "печатени страници според содржината: 12, 16, 26",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-34-Februar-1975_compressed.pdf#page=3"
   },
   {
     "id": "35",
@@ -568,10 +702,16 @@
     "month": "март",
     "filename": "Broj-35-Mart-1975_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-35-Mart-1975_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Ѕвездообразување, хемиска еволуција и вселенска соработка.",
+    "topics": [
+      "Ѕвездообразување",
+      "Космохемија",
+      "Астронаутика"
+    ],
+    "pages": "печатени страници според содржината: 10, 12, 18",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-35-Mart-1975_compressed.pdf#page=3"
   },
   {
     "id": "36",
@@ -580,10 +720,17 @@
     "month": "април",
     "filename": "Broj-36-April-1975_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-36-April-1975_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Идеи за меѓуѕвездена колонизација, радио-пораки кон вселената, Apollo–Soyuz, Месечина и озонски слој.",
+    "topics": [
+      "SETI",
+      "Месечина",
+      "Астронаутика",
+      "Атмосфера"
+    ],
+    "pages": "печатени страници според содржината: 8, 14, 16, 18, 20",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-36-April-1975_compressed.pdf#page=3"
   },
   {
     "id": "37",
@@ -592,10 +739,16 @@
     "month": "мај",
     "filename": "Broj-37-Maj-1975_compressed.pdf",
     "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-37-Maj-1975_compressed.pdf",
-    "status": "indexed",
-    "scope": "Линк во NASSA; содржината не е прегледана",
-    "summary": "Ова издание е евидентирано во архивата. Резимето ќе се внесе по читање и проверка на научните написи.",
-    "topics": []
+    "status": "contents",
+    "scope": "Проверена оригинална табела со содржина преку OCR на PDF стр. 3. Издвоени теми и печатени страници; целосни написи и научни тврдења допрва се проверуваат.",
+    "summary": "Нови сознанија за Месечината, подготовка на Сојуз за средба во орбита и серијал за гравитација.",
+    "topics": [
+      "Месечина",
+      "Гравитација",
+      "Астронаутика"
+    ],
+    "pages": "печатени страници според содржината: 14, 16, 24",
+    "evidence": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-37-Maj-1975_compressed.pdf#page=3"
   },
   {
     "id": "38",
