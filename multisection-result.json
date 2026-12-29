@@ -1,0 +1,65 @@
+{
+  "target": "TIC 261136679 (Pi Mensae)",
+  "train_sectors": [
+    "pi-men-spoc-s01",
+    "pi-men-spoc-s11",
+    "pi-men-spoc-s12",
+    "pi-men-spoc-s13"
+  ],
+  "bin_count": 12427,
+  "baseline_days": 357.05201298037605,
+  "period_days": 6.267790526080777,
+  "reference_alert_period_days": 6.266571,
+  "difference_seconds": 105.36705337913475,
+  "epoch_btjd": 1325.5044326687798,
+  "duration_hours": 2.88,
+  "depth_ppm": 262.4764651036113,
+  "bls_snr": 66.36294845637654,
+  "coarse_trial_periods": 4500,
+  "coarse_peak_days": 6.2689486552567235,
+  "coherent_trial_periods": 450,
+  "sector_results": [
+    {
+      "file": "pi-men-spoc-s01.fits",
+      "bins": 3691,
+      "depth_ppm": 274.0103211066325,
+      "in_bins": 86,
+      "out_bins": 237,
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2018206045859-s0001-0000000261136679-0120-s_lc.fits"
+    },
+    {
+      "file": "pi-men-spoc-s11.fits",
+      "bins": 2351,
+      "depth_ppm": 352.07918574386986,
+      "in_bins": 34,
+      "out_bins": 125,
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2019112060037-s0011-0000000261136679-0143-s_lc.fits"
+    },
+    {
+      "file": "pi-men-spoc-s12.fits",
+      "bins": 2911,
+      "depth_ppm": 329.5965592653438,
+      "in_bins": 68,
+      "out_bins": 175,
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2019140104343-s0012-0000000261136679-0144-s_lc.fits"
+    },
+    {
+      "file": "pi-men-spoc-s13.fits",
+      "bins": 3474,
+      "depth_ppm": 295.81918424181896,
+      "in_bins": 69,
+      "out_bins": 194,
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2019169103026-s0013-0000000261136679-0146-s_lc.fits"
+    },
+    {
+      "file": "pi-men-spoc-s95.fits",
+      "held_out": true,
+      "bins": 3066,
+      "depth_ppm": 254.39439893915062,
+      "in_bins": 34,
+      "out_bins": 95,
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file/?uri=mast:TESS/product/tess2025206162959-s0095-0000000261136679-0292-s_lc.fits"
+    }
+  ],
+  "classification": "Known-target methodological validation, not a new discovery"
+}
