@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-29T20:25:25.329040+00:00",
+  "checked_at": "2026-12-29T20:27:00.069214+00:00",
   "total_issues": 182,
   "valid_pdfs": 182,
   "total_pages": 13711,
-  "front_scan_issues": 41,
-  "front_scan_pages": 164,
-  "toc_machine_found": 39,
-  "triaged_issues": 2,
-  "selected_scan_issues": 2,
+  "front_scan_issues": 50,
+  "front_scan_pages": 200,
+  "toc_machine_found": 45,
+  "triaged_issues": 12,
+  "selected_scan_issues": 12,
   "manual_review_counts": {
-    "contents": 2,
+    "contents": 27,
     "article": 11,
-    "indexed": 167,
+    "indexed": 142,
     "cover": 2
   },
   "issues": [
@@ -89,9 +89,14 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Космологија"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        10,
+        11
+      ],
       "manual_status": "article",
       "errors": 0
     },
@@ -111,9 +116,14 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори"
+      ],
+      "candidate_count": 1,
+      "selected_pages_machine_read": [
+        28,
+        29
+      ],
       "manual_status": "article",
       "errors": 0
     },
@@ -133,9 +143,15 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 4,
+      "selected_pages_machine_read": [
+        20,
+        21
+      ],
       "manual_status": "article",
       "errors": 0
     },
@@ -155,9 +171,14 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Космологија"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        29,
+        30
+      ],
       "manual_status": "article",
       "errors": 0
     },
@@ -177,9 +198,15 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        13,
+        14
+      ],
       "manual_status": "article",
       "errors": 0
     },
@@ -199,9 +226,15 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Космологија"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        12,
+        13
+      ],
       "manual_status": "article",
       "errors": 0
     },
@@ -221,9 +254,15 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 3,
+      "selected_pages_machine_read": [
+        14,
+        15
+      ],
       "manual_status": "article",
       "errors": 0
     },
@@ -243,9 +282,14 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Планети и мали тела"
+      ],
+      "candidate_count": 1,
+      "selected_pages_machine_read": [
+        19,
+        20
+      ],
       "manual_status": "article",
       "errors": 0
     },
@@ -265,9 +309,16 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Космологија",
+        "Планети и мали тела",
+        "Фундаментална физика"
+      ],
+      "candidate_count": 3,
+      "selected_pages_machine_read": [
+        7,
+        8
+      ],
       "manual_status": "article",
       "errors": 0
     },
@@ -287,9 +338,14 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори"
+      ],
+      "candidate_count": 1,
+      "selected_pages_machine_read": [
+        16,
+        17
+      ],
       "manual_status": "article",
       "errors": 0
     },
@@ -312,7 +368,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -334,7 +390,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -356,7 +412,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -378,7 +434,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -400,7 +456,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -422,7 +478,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -442,7 +498,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -464,7 +520,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -486,7 +542,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -508,7 +564,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -530,7 +586,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -552,7 +608,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -574,7 +630,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -596,7 +652,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -618,7 +674,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -640,7 +696,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -662,7 +718,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -684,7 +740,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -706,7 +762,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -728,7 +784,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -750,7 +806,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -772,7 +828,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -794,7 +850,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -816,7 +872,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -839,7 +895,7 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -935,7 +991,12 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-42-Oktobar-1975_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 64,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
@@ -950,8 +1011,15 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-43-Novembar-1975_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 64,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
@@ -965,7 +1033,12 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-44-Decembar-1975_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 64,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
@@ -980,7 +1053,12 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-45-Januar-1976_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 64,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
@@ -995,8 +1073,15 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-46-Februar-1976_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 64,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
@@ -1010,8 +1095,15 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-47-Mart-1976_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 64,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
@@ -1025,8 +1117,15 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-48-April-1976_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 64,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
@@ -1040,8 +1139,15 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-49-Maj-1976_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 64,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
@@ -1055,8 +1161,15 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-50-Jun-1976_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 64,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
