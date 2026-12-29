@@ -1,19 +1,24 @@
 {
-  "checked_at": "2026-12-29T20:29:20.409951+00:00",
+  "checked_at": "2026-12-29T21:13:07.073963+00:00",
   "total_issues": 182,
   "valid_pdfs": 182,
   "total_pages": 13711,
-  "front_scan_issues": 66,
-  "front_scan_pages": 263,
-  "toc_machine_found": 52,
-  "triaged_issues": 31,
-  "selected_scan_issues": 28,
+  "front_scan_issues": 182,
+  "front_scan_pages": 719,
+  "toc_machine_found": 79,
+  "triaged_issues": 182,
+  "selected_scan_issues": 60,
   "manual_review_counts": {
-    "contents": 23,
-    "article": 15,
-    "indexed": 142,
+    "contents": 49,
+    "article": 17,
+    "indexed": 114,
     "cover": 2
   },
+  "full_ocr_issues": 26,
+  "full_ocr_pages_checked": 1666,
+  "full_ocr_pages_with_text": 1627,
+  "full_ocr_blank_or_error": 39,
+  "candidate_count": 172,
   "issues": [
     {
       "id": "1",
@@ -41,6 +46,10 @@
         18,
         19
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 62,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 2,
       "manual_status": "contents",
       "errors": 0
     },
@@ -70,6 +79,10 @@
         6,
         7
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 59,
+      "full_pages_checked": 62,
+      "full_pages_blank_or_error": 3,
       "manual_status": "contents",
       "errors": 0
     },
@@ -97,6 +110,10 @@
         10,
         11
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 63,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 1,
       "manual_status": "article",
       "errors": 0
     },
@@ -124,6 +141,10 @@
         28,
         29
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 64,
+      "full_pages_checked": 65,
+      "full_pages_blank_or_error": 1,
       "manual_status": "article",
       "errors": 0
     },
@@ -152,6 +173,10 @@
         20,
         21
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 64,
+      "full_pages_checked": 66,
+      "full_pages_blank_or_error": 2,
       "manual_status": "article",
       "errors": 0
     },
@@ -179,6 +204,10 @@
         29,
         30
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 64,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 0,
       "manual_status": "article",
       "errors": 0
     },
@@ -207,6 +236,10 @@
         13,
         14
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 63,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 1,
       "manual_status": "article",
       "errors": 0
     },
@@ -235,6 +268,10 @@
         12,
         13
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 61,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 3,
       "manual_status": "article",
       "errors": 0
     },
@@ -263,6 +300,10 @@
         14,
         15
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 65,
+      "full_pages_checked": 65,
+      "full_pages_blank_or_error": 0,
       "manual_status": "article",
       "errors": 0
     },
@@ -290,6 +331,10 @@
         19,
         20
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 64,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 0,
       "manual_status": "article",
       "errors": 0
     },
@@ -319,6 +364,10 @@
         7,
         8
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 62,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 2,
       "manual_status": "article",
       "errors": 0
     },
@@ -346,6 +395,10 @@
         16,
         17
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 61,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 3,
       "manual_status": "article",
       "errors": 0
     },
@@ -374,6 +427,10 @@
         42,
         43
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 63,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 1,
       "manual_status": "contents",
       "errors": 0
     },
@@ -402,6 +459,10 @@
         16,
         17
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 64,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 0,
       "manual_status": "article",
       "errors": 0
     },
@@ -431,6 +492,10 @@
         23,
         24
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 64,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -459,6 +524,10 @@
         18,
         19
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 64,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -481,6 +550,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 58,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 6,
       "manual_status": "contents",
       "errors": 0
     },
@@ -503,6 +576,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 63,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 1,
       "manual_status": "contents",
       "errors": 0
     },
@@ -523,6 +600,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 55,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 9,
       "manual_status": "article",
       "errors": 0
     },
@@ -551,6 +632,10 @@
         34,
         35
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 68,
+      "full_pages_checked": 68,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -578,6 +663,10 @@
         16,
         17
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 58,
+      "full_pages_checked": 60,
+      "full_pages_blank_or_error": 2,
       "manual_status": "contents",
       "errors": 0
     },
@@ -606,6 +695,10 @@
         12,
         13
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 63,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 1,
       "manual_status": "contents",
       "errors": 0
     },
@@ -634,6 +727,10 @@
         15,
         16
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 64,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -662,6 +759,10 @@
         22,
         23
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 63,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 1,
       "manual_status": "contents",
       "errors": 0
     },
@@ -689,6 +790,10 @@
         18,
         19
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 64,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -717,6 +822,10 @@
         18,
         19
       ],
+      "full_ocr_complete": true,
+      "full_pages_with_text": 64,
+      "full_pages_checked": 64,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -745,6 +854,10 @@
         36,
         37
       ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -773,6 +886,10 @@
         12,
         13
       ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "article",
       "errors": 0
     },
@@ -801,6 +918,10 @@
         15,
         16
       ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -829,6 +950,10 @@
         16,
         17
       ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -857,6 +982,10 @@
         8,
         9
       ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -876,9 +1005,20 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Космологија",
+        "Планети и мали тела",
+        "Потрага по живот"
+      ],
+      "candidate_count": 3,
+      "selected_pages_machine_read": [
+        20,
+        21
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -898,9 +1038,19 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 3,
+      "selected_pages_machine_read": [
+        18,
+        19
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -920,9 +1070,18 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Планети и мали тела"
+      ],
+      "candidate_count": 1,
+      "selected_pages_machine_read": [
+        16,
+        17
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "article",
       "errors": 0
     },
@@ -942,9 +1101,19 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Космологија"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        10,
+        11
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -964,9 +1133,20 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 3,
+      "selected_pages_machine_read": [
+        8,
+        9
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -987,9 +1167,21 @@
         2,
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Планети и мали тела",
+        "Потрага по живот",
+        "Фундаментална физика"
+      ],
+      "candidate_count": 4,
+      "selected_pages_machine_read": [
+        30,
+        31
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "contents",
       "errors": 0
     },
@@ -1010,7 +1202,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1029,10 +1225,19 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Космологија"
+      ],
+      "candidate_count": 1,
+      "selected_pages_machine_read": [
+        16,
+        17
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1051,10 +1256,20 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 4,
+      "selected_pages_machine_read": [
+        38,
+        39
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1073,10 +1288,21 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        14,
+        15
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1096,7 +1322,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1115,10 +1345,20 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        34,
+        35
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1138,7 +1378,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1158,7 +1402,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1180,7 +1428,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1199,10 +1451,23 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти",
+        "Космологија",
+        "Планети и мали тела",
+        "Фундаментална физика"
+      ],
+      "candidate_count": 7,
+      "selected_pages_machine_read": [
+        16,
+        17
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1224,7 +1489,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1246,7 +1515,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1265,10 +1538,21 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        7,
+        8
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1287,10 +1571,20 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Астрономски инструменти",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 1,
+      "selected_pages_machine_read": [
+        8,
+        9
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1312,7 +1606,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1332,7 +1630,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1352,7 +1654,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1372,7 +1678,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1392,7 +1702,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1411,10 +1725,22 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти",
+        "Планети и мали тела",
+        "Потрага по живот"
+      ],
+      "candidate_count": 6,
+      "selected_pages_machine_read": [
+        40,
+        41
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "article",
       "errors": 0
     },
     {
@@ -1433,10 +1759,21 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Астрономски инструменти",
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 4,
+      "selected_pages_machine_read": [
+        12,
+        13
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1455,10 +1792,22 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти",
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 6,
+      "selected_pages_machine_read": [
+        12,
+        13
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1478,7 +1827,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1497,10 +1850,22 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти",
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 7,
+      "selected_pages_machine_read": [
+        11,
+        12
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1519,10 +1884,20 @@
       "toc_machine_found": [
         3
       ],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "candidate_topics": [
+        "Космологија",
+        "Потрага по живот"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        12,
+        13
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1542,7 +1917,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1562,7 +1941,11 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "article",
       "errors": 0
     },
     {
@@ -1572,12 +1955,29 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-65-Septembar-1977_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 80,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
-      "manual_status": "indexed",
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Астрономски инструменти",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 3,
+      "selected_pages_machine_read": [
+        12,
+        13
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
+      "manual_status": "contents",
       "errors": 0
     },
     {
@@ -1597,6 +1997,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1607,11 +2011,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-67-Novembar-1977_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 80,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1622,11 +2035,30 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-68-Decembar-1977_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 80,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти",
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 7,
+      "selected_pages_machine_read": [
+        12,
+        13
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1646,6 +2078,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1656,11 +2092,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-73-Maj-1978.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1671,11 +2116,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-81-Januar-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1686,11 +2142,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-82-Februar-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1701,11 +2166,29 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-83-Mart-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        10,
+        11
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1716,11 +2199,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-84-April-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1731,11 +2223,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-85-Maj-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1746,11 +2247,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-86-Jun-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1761,11 +2271,29 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-87-Jul-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти",
+        "Космологија"
+      ],
+      "candidate_count": 4,
+      "selected_pages_machine_read": [
+        19,
+        20
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1776,11 +2304,27 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-88-Avgust-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Астрономски инструменти"
+      ],
+      "candidate_count": 1,
+      "selected_pages_machine_read": [
+        14,
+        15
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1791,11 +2335,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-89-Septembar-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1806,11 +2359,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-90-Oktobar-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1821,11 +2383,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-91-Novembar-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1836,11 +2407,29 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-92-Decembar-1979_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти",
+        "Фундаментална физика"
+      ],
+      "candidate_count": 4,
+      "selected_pages_machine_read": [
+        88,
+        89
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1851,11 +2440,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-93-Januar-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1866,11 +2464,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-94-Februar-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1881,11 +2488,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-95-Mart-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 99,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1896,11 +2512,19 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-96-April-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1911,11 +2535,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-97-Maj-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1926,11 +2559,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-97-2-Maj-TITO-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 64,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1941,11 +2583,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-98-Jun-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1956,11 +2607,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-99-Jul-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1971,11 +2631,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-100-Avgust-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 116,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -1986,11 +2655,30 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-101-Septembar-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 116,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти",
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 6,
+      "selected_pages_machine_read": [
+        87,
+        88
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2001,11 +2689,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-102-Oktobar-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2016,11 +2713,30 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-103-Novembar-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 116,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Астрономски инструменти",
+        "Космологија",
+        "Планети и мали тела",
+        "Фундаментална физика"
+      ],
+      "candidate_count": 5,
+      "selected_pages_machine_read": [
+        70,
+        71
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2031,11 +2747,28 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-104-Decembar-1980_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Ѕвезди и променливи извори",
+        "Астрономски инструменти"
+      ],
+      "candidate_count": 1,
+      "selected_pages_machine_read": [
+        80,
+        81
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2046,11 +2779,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-118-Februar-1982_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2061,11 +2803,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-119-Mart-1982_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2076,11 +2829,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-165-Januar-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2091,11 +2853,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-166-Februar-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2106,11 +2877,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-167-Mart-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2121,11 +2901,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-168-April-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2136,11 +2925,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-169-Maj-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2151,11 +2951,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-170-Jun-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2166,11 +2975,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-171-Jul-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2181,11 +2999,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-172-Avgust-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2196,11 +3023,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-173-Septembar-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2211,11 +3047,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-174-Oktobar-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2226,11 +3071,27 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-175-Novembar-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Планети и мали тела"
+      ],
+      "candidate_count": 1,
+      "selected_pages_machine_read": [
+        59,
+        60
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2241,11 +3102,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-176-Decembar-1986_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2256,11 +3126,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-177-Januar-1987_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 67,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2271,11 +3150,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-180-April-1987_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2286,11 +3174,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-181-Maj-1987_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2301,11 +3198,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-182-Jun-1987_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2316,11 +3222,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-184-Avgust-1987_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2331,11 +3246,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-185-Septembar-1987_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2346,11 +3270,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-186-Oktobar-1987_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2361,11 +3294,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-187-Novembar-1987_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2376,11 +3318,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-188-Decembar-1987_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2391,11 +3342,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-189-Januar-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2406,11 +3366,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-190-Februar-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2421,11 +3390,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-191-Mart-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2436,11 +3414,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-192-April-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2451,11 +3438,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-193-Maj-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2466,11 +3462,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-194-Jun-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 76,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2481,11 +3488,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-195-Jul-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2496,11 +3512,27 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-196-Avgust-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Планети и мали тела"
+      ],
+      "candidate_count": 1,
+      "selected_pages_machine_read": [
+        64,
+        65
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "article",
       "errors": 0
     },
@@ -2511,11 +3543,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-197-Septembar-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2526,11 +3567,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-198-Oktobar-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2541,11 +3593,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-199-Novembar-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2556,11 +3617,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-200-Decembar-1988_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2571,11 +3641,26 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-201-Januar-1989_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Космологија"
+      ],
+      "candidate_count": 1,
+      "selected_pages_machine_read": [
+        34,
+        35
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2586,11 +3671,28 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-202-Februar-1989_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Космологија",
+        "Планети и мали тела"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        58,
+        59
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2601,11 +3703,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-204-April-1989_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2616,11 +3729,28 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-205-Maj-1989_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
-      "candidate_topics": [],
-      "candidate_count": 0,
-      "selected_pages_machine_read": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
+      "candidate_topics": [
+        "Планети и мали тела",
+        "Фундаментална физика"
+      ],
+      "candidate_count": 2,
+      "selected_pages_machine_read": [
+        8,
+        9
+      ],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2631,11 +3761,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-206-Jun-1989_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2646,11 +3787,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-207-Jul-1989_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2661,11 +3813,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-208-Avgust-1989_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2676,11 +3837,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-209-Septembar-1989_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2691,11 +3861,19 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-210-Oktobar-1989_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2706,11 +3884,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-211-Novembar-1989_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2721,11 +3908,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-212-Decembar-1989_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2736,11 +3932,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-213-Januar-1990_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2751,11 +3956,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-214-Februar-1990_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2766,11 +3980,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-215-Mart-1990_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2781,11 +4004,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-217-Maj-1990_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2796,11 +4028,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-219-Jul-1990_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2811,11 +4052,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-220-Avgust-1990_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2826,11 +4076,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-221-Septembar-1990_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2841,11 +4100,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-222-Oktobar-1990_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2856,11 +4124,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-224-Decembar-1990_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2871,11 +4148,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-225-Januar-1991.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2886,11 +4172,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-226-Februar-1991.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2901,11 +4198,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-227-Mart-1991.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2916,11 +4224,19 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-228-April-1991.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2931,11 +4247,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-229-Maj-1991.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2946,11 +4271,19 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-230-Juni-1991.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2961,11 +4294,19 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-231-Juli-Avgust-1991.pdf",
       "pdf_valid": true,
       "total_pages": 100,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2976,11 +4317,19 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-232-Septembar-1991.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -2991,11 +4340,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-233-Oktobar-1991.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "cover",
       "errors": 0
     },
@@ -3006,11 +4364,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-234-Novembar-1991.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "cover",
       "errors": 0
     },
@@ -3021,11 +4388,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-235-Decembar-1991.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        2
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3036,11 +4414,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-236-Januar-1992.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3051,11 +4438,21 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-237-Februar-1992.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3066,11 +4463,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-238-Mart-1992.pdf",
       "pdf_valid": true,
       "total_pages": 84,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3081,11 +4487,22 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-247-Januar-1995.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
-      "toc_machine_found": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "toc_machine_found": [
+        3
+      ],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3096,11 +4513,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-248-Februar-1995.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3111,11 +4537,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-272-Novembar-1997.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3126,11 +4561,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-284-Januar-1999_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3141,11 +4585,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-285-Februar-1999_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3156,11 +4609,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-286-Mart-1999_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3171,11 +4633,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-287-Oktobar-1999_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3186,11 +4657,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-288-Novembar-1999_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3201,11 +4681,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-290-Januar-2000_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3216,11 +4705,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-291-Februar-2000_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3231,11 +4729,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-293-April-2000_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3246,11 +4753,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-295-Jun-2000_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3261,11 +4777,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-297-Avgust-2000.pdf",
       "pdf_valid": true,
       "total_pages": 67,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3276,11 +4801,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-298-Septembar-2000_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3291,11 +4825,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-299-Oktobar-2000_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3306,11 +4849,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-300-Novembar-2000_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3321,11 +4873,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-301-Decembar-2000_compressed.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -3336,11 +4897,20 @@
       "url": "https://nebula-nassa.rs/wp-content/uploads/pdf/galaksija/Broj-302-Januar-2001.pdf",
       "pdf_valid": true,
       "total_pages": 68,
-      "initial_ocr_pages": [],
+      "initial_ocr_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
       "toc_machine_found": [],
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
+      "full_ocr_complete": false,
+      "full_pages_with_text": 0,
+      "full_pages_checked": 0,
+      "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
     }
