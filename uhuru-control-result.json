@@ -1,0 +1,27 @@
+{
+  "catalog_rows": 339,
+  "blank_historical_comment_count": 109,
+  "median_error_area_deg2": 0.3119,
+  "area_gt_1deg2": 103,
+  "area_gt_0_1deg2": 235,
+  "max_error_area_deg2": 23.9342,
+  "percentile_90_error_area_deg2": 2.6192,
+  "known_control": "3C 273 / 4U1226+02",
+  "historical_ra_deg": 187.15930538,
+  "historical_dec_deg": 2.20358754,
+  "historical_error_area_deg2": 0.0571,
+  "area_equivalent_radius_arcmin": 8.088991297061705,
+  "known_offset_arcmin": 11.523416954323196,
+  "small_circle_matches": 0,
+  "wide_circle_radius_deg": 0.4,
+  "wide_circle_matches": 1,
+  "wide_matches": [
+    {
+      "name": "1eRASS J122906.7+020309",
+      "ra_deg": 187.27810257942932,
+      "dec_deg": 2.0524380819049135,
+      "offset_from_known_arcsec": 1.5312867492932007
+    }
+  ],
+  "caveat": "Circular area proxy is not original elongated confidence polygon. Missing catalog counterpart does not establish source disappearance. 4U and eRASS1HARD bands and thresholds differ."
+}
