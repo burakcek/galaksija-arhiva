@@ -340,7 +340,13 @@
     "sourceTitle": "Fireworks of newborn stars",
     "sourceDate": "14.10.2024",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2442a.jpg",
+      "credit": "ESO/VPHAS+ survey",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2442a/"
+    }
   },
   {
     "slug": "eso-vela-supernova",
@@ -370,7 +376,13 @@
     "sourceTitle": "This is all that’s left of a giant star",
     "sourceDate": "24.06.2024",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2426a.jpg",
+      "credit": "ESO/VPHAS+ team. Acknowledgement: Cambridge Astronomical Survey Unit",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2426a/"
+    }
   },
   {
     "slug": "eso-gum46-roze",
@@ -402,7 +414,13 @@
     "sourceTitle": "A bubblegum-pink nebula",
     "sourceDate": "13.05.2024",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2420a.jpg",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2420a/"
+    }
   },
   {
     "slug": "eso-galaksija-ngc3312",
@@ -435,7 +453,13 @@
     "sourceTitle": "An astrophysical robbery",
     "sourceDate": "09.09.2024",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2437a.jpg",
+      "credit": "ESO/INAF/M. Spavone, E. Iodice",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2437a/"
+    }
   },
   {
     "slug": "eso-3i-atlas",
@@ -465,7 +489,13 @@
     "sourceTitle": "Deep VLT image of 3I/ATLAS, a new interstellar object",
     "sourceDate": "08.07.2025",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2527a.jpg",
+      "credit": "ESO/O. Hainaut",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2527a/"
+    }
   },
   {
     "slug": "eso-kometa-tsuchinshan",
@@ -496,7 +526,13 @@
     "sourceTitle": "Comet Tsuchinshan-ATLAS meets the ESO Supernova",
     "sourceDate": "21.10.2024",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2443a.jpg",
+      "credit": "ESO/J. C. Muñoz-Mateos",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2443a/"
+    }
   },
   {
     "slug": "eso-adaptivna-optika",
@@ -527,7 +563,13 @@
     "sourceTitle": "Exciting skies above the ELT",
     "sourceDate": "19.05.2025",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2520a.jpg",
+      "credit": "ESO",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2520a/"
+    }
   },
   {
     "slug": "eso-ogledalo-la-silla",
@@ -558,7 +600,13 @@
     "sourceTitle": "Washing a mirror’s troubles away",
     "sourceDate": "16.06.2025",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2524a.jpg",
+      "credit": "A. Silber/ESO",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2524a/"
+    }
   },
   {
     "slug": "eso-planetarna-parada",
@@ -589,7 +637,13 @@
     "sourceTitle": "A planetary party portrait above Paranal",
     "sourceDate": "10.03.2025",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2510a.jpg",
+      "credit": "B.Haeussler/ESO",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2510a/"
+    }
   },
   {
     "slug": "eso-elt-opticki-sistem",
@@ -621,7 +675,13 @@
     "sourceTitle": "The framework for greatness",
     "sourceDate": "10.02.2025",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2506a.jpg",
+      "credit": "ESO/G. Vecchia",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2506a/"
+    }
   },
   {
     "slug": "eso-alma-priemnici",
@@ -653,7 +713,13 @@
     "sourceTitle": "The many eyes of ALMA",
     "sourceDate": "28.04.2025",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2517a.jpg",
+      "credit": "S. Otarola/ESO",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2517a/"
+    }
   },
   {
     "slug": "eso-vulkanska-senka",
@@ -684,6 +750,12 @@
     "sourceTitle": "A volcanic sunrise",
     "sourceDate": "12.05.2025",
     "license": "CC BY 4.0",
-    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација"
+    "translationDisclosure": "Целосен превод на уредничкиот текст со ВИ, без фотографија и веб-навигација",
+    "image": {
+      "url": "https://cdn.eso.org/images/screen/potw2519a.jpg",
+      "credit": "F. Millour/ESO",
+      "license": "CC BY 4.0",
+      "source": "https://www.eso.org/public/images/potw2519a/"
+    }
   }
 ]
