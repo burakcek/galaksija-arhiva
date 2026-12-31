@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T13:04:42.529Z",
+  "checked_at": "2026-12-31T18:04:07.793Z",
   "total_issues": 182,
   "valid_pdfs": 182,
   "total_pages": 13711,
@@ -14,10 +14,10 @@
     "indexed": 114,
     "cover": 2
   },
-  "full_ocr_issues": 142,
-  "full_ocr_pages_checked": 10624,
-  "full_ocr_pages_with_text": 10457,
-  "full_ocr_blank_or_error": 167,
+  "full_ocr_issues": 145,
+  "full_ocr_pages_checked": 10876,
+  "full_ocr_pages_with_text": 10708,
+  "full_ocr_blank_or_error": 168,
   "candidate_count": 172,
   "issues": [
     {
@@ -3942,9 +3942,9 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "full_ocr_complete": false,
-      "full_pages_with_text": 0,
-      "full_pages_checked": 0,
+      "full_ocr_complete": true,
+      "full_pages_with_text": 84,
+      "full_pages_checked": 84,
       "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
@@ -3966,9 +3966,9 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "full_ocr_complete": false,
-      "full_pages_with_text": 0,
-      "full_pages_checked": 0,
+      "full_ocr_complete": true,
+      "full_pages_with_text": 84,
+      "full_pages_checked": 84,
       "full_pages_blank_or_error": 0,
       "manual_status": "indexed",
       "errors": 0
@@ -4014,10 +4014,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "full_ocr_complete": false,
-      "full_pages_with_text": 0,
-      "full_pages_checked": 0,
-      "full_pages_blank_or_error": 0,
+      "full_ocr_complete": true,
+      "full_pages_with_text": 83,
+      "full_pages_checked": 84,
+      "full_pages_blank_or_error": 1,
       "manual_status": "indexed",
       "errors": 0
     },
