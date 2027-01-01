@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T13:08:06.929Z",
+  "checked_at": "2027-01-01T13:09:09.870Z",
   "total_issues": 182,
   "valid_pdfs": 182,
   "total_pages": 13711,
@@ -10,8 +10,8 @@
   "selected_scan_issues": 60,
   "manual_review_counts": {
     "contents": 49,
-    "article": 17,
-    "indexed": 114,
+    "article": 18,
+    "indexed": 113,
     "cover": 2
   },
   "full_ocr_issues": 149,
@@ -4162,7 +4162,7 @@
       "full_pages_with_text": 79,
       "full_pages_checked": 84,
       "full_pages_blank_or_error": 5,
-      "manual_status": "indexed",
+      "manual_status": "article",
       "errors": 0
     },
     {
