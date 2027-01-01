@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T07:09:00.730Z",
+  "checked_at": "2027-01-01T13:08:06.929Z",
   "total_issues": 182,
   "valid_pdfs": 182,
   "total_pages": 13711,
@@ -14,10 +14,10 @@
     "indexed": 114,
     "cover": 2
   },
-  "full_ocr_issues": 148,
-  "full_ocr_pages_checked": 11128,
-  "full_ocr_pages_with_text": 10958,
-  "full_ocr_blank_or_error": 170,
+  "full_ocr_issues": 149,
+  "full_ocr_pages_checked": 11212,
+  "full_ocr_pages_with_text": 11037,
+  "full_ocr_blank_or_error": 175,
   "candidate_count": 172,
   "issues": [
     {
@@ -4158,10 +4158,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "full_ocr_complete": false,
-      "full_pages_with_text": 0,
-      "full_pages_checked": 0,
-      "full_pages_blank_or_error": 0,
+      "full_ocr_complete": true,
+      "full_pages_with_text": 79,
+      "full_pages_checked": 84,
+      "full_pages_blank_or_error": 5,
       "manual_status": "indexed",
       "errors": 0
     },
