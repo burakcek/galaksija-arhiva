@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T18:08:04.863Z",
+  "checked_at": "2027-01-02T07:02:44.257Z",
   "total_issues": 182,
   "valid_pdfs": 182,
   "total_pages": 13711,
@@ -14,9 +14,9 @@
     "indexed": 113,
     "cover": 2
   },
-  "full_ocr_issues": 157,
-  "full_ocr_pages_checked": 11900,
-  "full_ocr_pages_with_text": 11695,
+  "full_ocr_issues": 163,
+  "full_ocr_pages_checked": 12404,
+  "full_ocr_pages_with_text": 12187,
   "full_ocr_blank_or_error": 205,
   "candidate_count": 172,
   "issues": [
@@ -4326,10 +4326,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "full_ocr_complete": false,
-      "full_pages_with_text": 0,
-      "full_pages_checked": 0,
-      "full_pages_blank_or_error": 0,
+      "full_ocr_complete": true,
+      "full_pages_with_text": 82,
+      "full_pages_checked": 84,
+      "full_pages_blank_or_error": 2,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -4350,10 +4350,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "full_ocr_complete": false,
-      "full_pages_with_text": 0,
-      "full_pages_checked": 0,
-      "full_pages_blank_or_error": 0,
+      "full_ocr_complete": true,
+      "full_pages_with_text": 82,
+      "full_pages_checked": 84,
+      "full_pages_blank_or_error": 2,
       "manual_status": "cover",
       "errors": 0
     },
@@ -4374,10 +4374,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "full_ocr_complete": false,
-      "full_pages_with_text": 0,
-      "full_pages_checked": 0,
-      "full_pages_blank_or_error": 0,
+      "full_ocr_complete": true,
+      "full_pages_with_text": 82,
+      "full_pages_checked": 84,
+      "full_pages_blank_or_error": 2,
       "manual_status": "cover",
       "errors": 0
     },
@@ -4400,10 +4400,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "full_ocr_complete": false,
-      "full_pages_with_text": 0,
-      "full_pages_checked": 0,
-      "full_pages_blank_or_error": 0,
+      "full_ocr_complete": true,
+      "full_pages_with_text": 83,
+      "full_pages_checked": 84,
+      "full_pages_blank_or_error": 1,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -4424,10 +4424,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "full_ocr_complete": false,
-      "full_pages_with_text": 0,
-      "full_pages_checked": 0,
-      "full_pages_blank_or_error": 0,
+      "full_ocr_complete": true,
+      "full_pages_with_text": 82,
+      "full_pages_checked": 84,
+      "full_pages_blank_or_error": 2,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -4449,10 +4449,10 @@
       "candidate_topics": [],
       "candidate_count": 0,
       "selected_pages_machine_read": [],
-      "full_ocr_complete": false,
-      "full_pages_with_text": 0,
-      "full_pages_checked": 0,
-      "full_pages_blank_or_error": 0,
+      "full_ocr_complete": true,
+      "full_pages_with_text": 81,
+      "full_pages_checked": 84,
+      "full_pages_blank_or_error": 3,
       "manual_status": "indexed",
       "errors": 0
     },
@@ -4914,5 +4914,6 @@
       "manual_status": "indexed",
       "errors": 0
     }
-  ]
+  ],
+  "full_ocr_pages_blank_or_error": 217
 }
